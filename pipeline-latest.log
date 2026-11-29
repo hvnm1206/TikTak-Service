@@ -1,33 +1,25 @@
-SOURCE vnexpress-sohoa items=17 kept=17 errors=0 
-SOURCE genk items=53 kept=48 errors=0 
-SOURCE techcrunch items=8 kept=5 errors=0 
-SOURCE theverge items=11 kept=10 errors=0 
+SOURCE vnexpress-sohoa items=16 kept=16 errors=0 
+SOURCE genk items=56 kept=51 errors=0 
+SOURCE techcrunch items=15 kept=11 errors=0 
+SOURCE theverge items=11 kept=11 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE google-ai items=0 kept=0 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=1 kept=1 errors=0 
+SOURCE zdnet-ai items=2 kept=2 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
 SOURCE wired-ai items=0 kept=0 errors=0 
-SOURCE thanhnien-cn items=19 kept=19 errors=0 
-SOURCE tuoitre-nss items=2 kept=2 errors=0 
-SOURCE hackernews-sec items=4 kept=4 errors=0 
-SOURCE bleeping items=9 kept=9 errors=0 
+SOURCE thanhnien-cn items=18 kept=18 errors=0 
+SOURCE tuoitre-nss items=1 kept=1 errors=0 
+SOURCE hackernews-sec items=1 kept=1 errors=0 
+SOURCE bleeping items=6 kept=6 errors=0 
 SOURCE securityweek-ai items=0 kept=0 errors=0 
-SOURCE darkreading items=2 kept=2 errors=0 
-NEW_ARTICLES 25 of pool 127
-GPT_MISSING https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data
-GPT_MISSING https://genk.vn/mot-thu-tuong-nho-co-the-keo-sap-ca-pc-microsoft-dang-muon-tu-lam-de-cham-dut-canh-nay-165261129155659814.chn
-GPT_MISSING https://vnexpress.net/vinh-danh-114-sang-kien-khoa-hoc-cong-nghe-trong-giao-duc-5150230.html
-GPT_MISSING https://genk.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-165261129131515002.chn
-GPT_MISSING https://genk.vn/4-doi-sinh-vien-vao-chung-ket-tam-nhin-thuong-hieu-2026-idea-hay-la-chua-du-165261129132632565.chn
-GPT_MISSING https://thanhnien.vn/apple-ky-hop-dong-dai-han-mua-dram-voi-samsung-185261129110754209.htm
-GPT_MISSING https://genk.vn/quy-dinh-ve-camera-an-ninh-da-chinh-thuc-co-hieu-luc-nguoi-dan-can-chu-y-165261129130342459.chn
-GPT_MISSING https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html
+SOURCE darkreading items=0 kept=0 errors=0 
+NEW_ARTICLES 46 of pool 127
 GPT_MISSING https://thanhnien.vn/macbook-pro-cam-sac-lien-tuc-gan-2-nam-pin-van-bao-100-185261129101004965.htm
 GPT_MISSING https://thanhnien.vn/gpt-6-cua-openai-tien-vao-linh-vuc-thiet-ke-protein-185261129105738798.htm
 GPT_MISSING https://vnexpress.net/cho-robot-chiu-nong-1-000-do-c-nho-mac-ao-chong-chay-5150126.html
 GPT_MISSING https://genk.vn/4-chiec-iphone-pro-max-cu-gia-re-dang-mua-nhat-thoi-diem-thang-11-2026-165261129095117213.chn
 GPT_MISSING https://genk.vn/xiaomi-ra-mat-tv-redmi-55-inch-gia-chi-6-trieu-man-hinh-4k-toi-165hz-165261129034255343.chn
 GPT_MISSING https://genk.vn/lo-dien-hinh-anh-san-pham-moi-duoc-cho-la-cua-apple-sau-iphone-duo-165261129090357983.chn
-RUN_SUMMARY {"run_id": "20261129-1115-687d6b", "new_written": 11, "model": "gpt-6-luna", "tokens": {"in": 5243, "cached": 0, "out": 1459}, "est_usd": 0.001254, "d1_calls": 54}
+RUN_SUMMARY {"run_id": "20261129-1943-8f2a9c", "new_written": 40, "model": "gpt-6-luna", "tokens": {"in": 10087, "cached": 0, "out": 4882}, "est_usd": 0.00345, "d1_calls": 90}
