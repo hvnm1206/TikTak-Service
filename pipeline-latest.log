@@ -1,19 +1,19 @@
-SOURCE vnexpress-sohoa items=16 kept=16 errors=0 
-SOURCE genk items=60 kept=54 errors=0 
+SOURCE vnexpress-sohoa items=19 kept=19 errors=0 
+SOURCE genk items=68 kept=63 errors=0 
 SOURCE techcrunch items=21 kept=15 errors=0 
 SOURCE theverge items=12 kept=11 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
 SOURCE google-ai items=0 kept=0 errors=0 
-SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=1 kept=1 errors=0 
-SOURCE mit-tr-ai items=0 kept=0 errors=0 
-SOURCE wired-ai items=0 kept=0 errors=0 
+SOURCE the-decoder items=9 kept=9 errors=0 
+SOURCE zdnet-ai items=2 kept=2 errors=0 
+SOURCE mit-tr-ai items=1 kept=1 errors=0 
+SOURCE wired-ai items=2 kept=2 errors=0 
 SOURCE thanhnien-cn items=19 kept=19 errors=0 
 SOURCE tuoitre-nss items=1 kept=1 errors=0 
-SOURCE hackernews-sec items=1 kept=1 errors=0 
-SOURCE bleeping items=4 kept=4 errors=0 
+SOURCE hackernews-sec items=4 kept=4 errors=0 
+SOURCE bleeping items=8 kept=8 errors=0 
 SOURCE securityweek-ai items=0 kept=0 errors=0 
 SOURCE darkreading items=0 kept=0 errors=0 
-NEW_ARTICLES 26 of pool 132
-RUN_SUMMARY {"run_id": "20261130-0220-998c53", "new_written": 26, "model": "gpt-6-luna", "tokens": {"in": 5229, "cached": 0, "out": 3362}, "est_usd": 0.002204, "d1_calls": 74}
+NEW_ARTICLES 58 of pool 154
+RUN_SUMMARY {"run_id": "20261130-1241-4cb444", "new_written": 58, "model": "gpt-6-luna", "tokens": {"in": 12456, "cached": 0, "out": 7362}, "est_usd": 0.004927, "d1_calls": 107}
