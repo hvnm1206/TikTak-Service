@@ -1,25 +1,19 @@
 SOURCE vnexpress-sohoa items=16 kept=16 errors=0 
-SOURCE genk items=56 kept=51 errors=0 
-SOURCE techcrunch items=15 kept=11 errors=0 
-SOURCE theverge items=11 kept=11 errors=0 
+SOURCE genk items=60 kept=54 errors=0 
+SOURCE techcrunch items=21 kept=15 errors=0 
+SOURCE theverge items=12 kept=11 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
 SOURCE google-ai items=0 kept=0 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=2 kept=2 errors=0 
+SOURCE zdnet-ai items=1 kept=1 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
 SOURCE wired-ai items=0 kept=0 errors=0 
-SOURCE thanhnien-cn items=18 kept=18 errors=0 
+SOURCE thanhnien-cn items=19 kept=19 errors=0 
 SOURCE tuoitre-nss items=1 kept=1 errors=0 
 SOURCE hackernews-sec items=1 kept=1 errors=0 
-SOURCE bleeping items=6 kept=6 errors=0 
+SOURCE bleeping items=4 kept=4 errors=0 
 SOURCE securityweek-ai items=0 kept=0 errors=0 
 SOURCE darkreading items=0 kept=0 errors=0 
-NEW_ARTICLES 46 of pool 127
-GPT_MISSING https://thanhnien.vn/macbook-pro-cam-sac-lien-tuc-gan-2-nam-pin-van-bao-100-185261129101004965.htm
-GPT_MISSING https://thanhnien.vn/gpt-6-cua-openai-tien-vao-linh-vuc-thiet-ke-protein-185261129105738798.htm
-GPT_MISSING https://vnexpress.net/cho-robot-chiu-nong-1-000-do-c-nho-mac-ao-chong-chay-5150126.html
-GPT_MISSING https://genk.vn/4-chiec-iphone-pro-max-cu-gia-re-dang-mua-nhat-thoi-diem-thang-11-2026-165261129095117213.chn
-GPT_MISSING https://genk.vn/xiaomi-ra-mat-tv-redmi-55-inch-gia-chi-6-trieu-man-hinh-4k-toi-165hz-165261129034255343.chn
-GPT_MISSING https://genk.vn/lo-dien-hinh-anh-san-pham-moi-duoc-cho-la-cua-apple-sau-iphone-duo-165261129090357983.chn
-RUN_SUMMARY {"run_id": "20261129-1943-8f2a9c", "new_written": 40, "model": "gpt-6-luna", "tokens": {"in": 10087, "cached": 0, "out": 4882}, "est_usd": 0.00345, "d1_calls": 90}
+NEW_ARTICLES 26 of pool 132
+RUN_SUMMARY {"run_id": "20261130-0220-998c53", "new_written": 26, "model": "gpt-6-luna", "tokens": {"in": 5229, "cached": 0, "out": 3362}, "est_usd": 0.002204, "d1_calls": 74}
