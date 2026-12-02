@@ -1,90 +1,41 @@
-SOURCE vnexpress-sohoa items=22 kept=22 errors=0 
-SOURCE genk items=70 kept=63 errors=0 
-SOURCE techcrunch items=34 kept=23 errors=0 
-SOURCE theverge items=18 kept=17 errors=0 
-SOURCE openai items=3 kept=3 errors=0 
-SOURCE anthropic items=3 kept=3 errors=0 
-SOURCE google-ai items=3 kept=3 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE vnexpress-sohoa items=25 kept=25 errors=0 
+SOURCE genk items=73 kept=63 errors=0 
+SOURCE techcrunch items=40 kept=28 errors=0 
+SOURCE theverge items=20 kept=20 errors=0 
+SOURCE openai items=4 kept=4 errors=0 
+SOURCE anthropic items=0 kept=0 errors=0 
+SOURCE google-ai items=5 kept=5 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=6 kept=6 errors=0 
-SOURCE mit-tr-ai items=4 kept=4 errors=0 
-SOURCE wired-ai items=3 kept=3 errors=0 
+SOURCE zdnet-ai items=10 kept=10 errors=0 
+SOURCE mit-tr-ai items=8 kept=8 errors=0 
+SOURCE wired-ai items=9 kept=9 errors=0 
 SOURCE thanhnien-cn items=22 kept=22 errors=0 
-SOURCE tuoitre-nss items=0 kept=0 errors=0 
-SOURCE hackernews-sec items=11 kept=11 errors=0 
-SOURCE bleeping items=12 kept=12 errors=0 
-SOURCE securityweek-ai items=0 kept=0 errors=0 
-SOURCE darkreading items=5 kept=5 errors=0 
-NEW_ARTICLES 111 of pool 207
-GPT_MISSING https://www.anthropic.com/legal/ireland-gender-pay-gap-report
-GPT_MISSING https://www.anthropic.com/national-security-and-public-sector-advisory-council
-GPT_MISSING https://genk.vn/thai-lan-tang-manh-thue-tieu-thu-xe-dien-nhap-khau-gay-suc-ep-buoc-cac-hang-xe-trung-quoc-noi-dia-hoa-san-xuat-165261201104833352.chn
-GPT_MISSING https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
-GPT_MISSING https://genk.vn/dead-remain-va-cu-hich-24-trieu-luot-xem-khan-gia-khong-ghet-phim-ai-ho-chi-ghet-phim-do-165261201111518209.chn
-GPT_MISSING https://genk.vn/bi-an-moc-nguu-luu-ma-cua-gia-cat-luong-that-truyen-duoc-giai-ma-nho-co-vat-nghin-nam-165261201104733885.chn
-GPT_MISSING https://genk.vn/apple-music-replay-2026-ra-mat-tai-viet-nam-ban-da-cay-bai-nao-nhieu-nhat-tu-ngay-dau-dang-ky-165261201113539858.chn
-GPT_MISSING https://vnexpress.net/vanuatu-viet-nam-mo-rong-hop-tac-khoa-hoc-cong-nghe-ha-tang-so-5150895.html
-GPT_MISSING https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html
+SOURCE tuoitre-nss items=1 kept=1 errors=0 
+SOURCE hackernews-sec items=22 kept=22 errors=0 
+SOURCE bleeping items=15 kept=15 errors=0 
+SOURCE securityweek-ai items=1 kept=1 errors=0 
+SOURCE darkreading items=9 kept=9 errors=0 
+NEW_ARTICLES 176 of pool 252
+GPT_MISSING https://genk.vn/ton-60-gio-do-hop-giay-ve-sinh-ikea-thanh-co-may-steampunk-cuoi-cung-van-phai-keo-tay-165261201144825881.chn
 GPT_MISSING https://genk.vn/bi-an-sau-chiec-mat-na-vang-o-tay-tang-he-lo-vuong-quoc-co-bien-mat-nghin-nam-165261201104556358.chn
-GPT_MISSING https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale
-GPT_MISSING https://vnexpress.net/gigabyte-dieu-tra-tu-may-o-trung-quoc-lap-chip-nvidia-bi-cam-5150871.html
-GPT_MISSING https://genk.vn/cac-nha-khoa-hoc-phat-hien-mot-loai-ca-bien-sau-moi-ben-trong-bung-mot-con-ca-khac-165261201104420255.chn
-GPT_MISSING https://thanhnien.vn/9-chu-de-nhay-cam-khong-nen-hoi-chatgpt-185261129155652663.htm
-GPT_MISSING https://thanhnien.vn/cadence-gia-nhap-su-menh-genesis-ai-vao-cuoc-de-nhan-doi-nang-suat-khoa-hoc-my-185261201114422944.htm
-GPT_MISSING https://genk.vn/tat-ca-nguoi-dan-di-xe-may-chu-y-thong-bao-moi-nhat-tu-cong-an-165261201013646311.chn
-GPT_MISSING https://genk.vn/chinh-sach-ai-trung-quoc-xay-dung-khung-nang-luc-ai-cho-gan-200-trieu-hoc-sinh-pho-thong-165261201101737916.chn
-GPT_MISSING https://genk.vn/chuc-mung-sinh-nhat-chatgpt-4-tuoi-165261201094523285.chn
-GPT_MISSING https://thanhnien.vn/apple-chon-sai-nang-cap-camera-tren-iphone-18-pro-185261130111524195.htm
-GPT_MISSING https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale
-GPT_MISSING https://vnexpress.net/nha-khoa-hoc-quoc-te-cung-viet-nam-giai-bai-toan-dai-duong-nong-nghiep-5150854.html
-GPT_MISSING https://genk.vn/tu-180-nam-quang-hoc-cua-zeiss-den-vivo-v80-khi-nghe-thuat-chan-dung-la-dat-chu-the-thanh-tam-diem-cua-khung-hinh-165261201090254982.chn
-GPT_MISSING https://genk.vn/tu-1-12-nguoi-dan-chu-y-quy-dinh-moi-lien-quan-den-tai-khoan-ngan-hang-165261201013458125.chn
-GPT_MISSING https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
-GPT_MISSING https://thanhnien.vn/hoi-sinh-tinh-nang-chay-ung-dung-android-tren-windows-11-26h2-185261130122656408.htm
-GPT_MISSING https://genk.vn/thuong-hieu-tuong-da-chet-cua-sony-ra-mat-laptop-moi-man-hinh-16-inch-ram-toi-32gb-gia-tu-31-trieu-dong-165261130185729345.chn
-GPT_MISSING https://genk.vn/ha-noi-sap-co-400-gian-hang-cong-nghe-lan-dau-tien-vinh-danh-cac-ky-lan-viet-nam-165261201090620332.chn
-GPT_MISSING https://genk.vn/ngan-ngam-trao-luu-phim-ngan-bang-giay-o-trung-quoc-qua-so-rac-ai-roi-165261201090531056.chn
-GPT_MISSING https://genk.vn/giai-thuong-lap-trinh-game-danh-gia-lan-thu-9-buoc-phai-huy-bo-vi-lan-song-ai-khien-gia-tri-code-tay-hay-code-may-tro-nen-kho-phan-biet-165261201084605205.chn
-GPT_MISSING https://genk.vn/claude-tim-ra-diem-yeu-trong-hai-tieu-chuan-ma-hoa-hau-luong-tu-anthropic-chinh-thuc-len-tieng-165261201072240459.chn
-GPT_MISSING https://genk.vn/thu-nghiem-dau-tien-tai-anh-cho-phep-tro-ly-ai-tu-mua-9-banh-pizza-va-tru-tien-thang-ngan-hang-165261201081202683.chn
-GPT_MISSING https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale
-GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world
-GPT_MISSING https://thanhnien.vn/google-am-tham-thay-doi-trang-chu-nut-tim-kiem-bien-mat-sau-gan-30-nam-185261130234607756.htm
-GPT_MISSING https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale
-GPT_MISSING https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026
-GPT_MISSING https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online
-GPT_MISSING https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes
-GPT_MISSING https://genk.vn/may-tinh-luong-tu-con-chua-pho-bien-claude-ai-da-phat-hien-diem-yeu-trong-cong-nghe-ma-hoa-hau-luong-tu-165261201061505563.chn
-GPT_MISSING https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale
+GPT_MISSING https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome
+GPT_MISSING https://www.wired.com/story/youtube-year-end-recaps-generative-ai
+GPT_MISSING https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss
+GPT_MISSING https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday
 GPT_MISSING https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos
-GPT_MISSING https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia
-GPT_MISSING https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard
 GPT_MISSING https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
 GPT_MISSING https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc
 GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance
-GPT_MISSING https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful
-GPT_MISSING https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice
 GPT_MISSING https://blog.google/products-and-platforms/products/search/search-services-history-controls
-GPT_MISSING https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation
-GPT_MISSING https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong
-GPT_MISSING https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space
-GPT_MISSING https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation
-GPT_MISSING https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks
 GPT_MISSING https://genk.vn/chiec-ao-da-10000-usd-bien-thanh-ao-dior-khiem-ton-ong-jensen-huang-thay-doi-hinh-tuong-sau-ngay-tro-lai-nvidia-165261130210421345.chn
-GPT_MISSING https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work
-GPT_MISSING https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027
-GPT_MISSING https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google
 GPT_MISSING https://vnexpress.net/apple-hoi-sinh-dong-san-pham-red-voi-5-thiet-bi-moi-5150735.html
 GPT_MISSING https://genk.vn/3-mon-do-cong-nghe-sam-xong-la-nhe-ca-nguoi-di-dau-cung-thay-tien-165261130165454521.chn
-GPT_MISSING https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides
 GPT_MISSING https://thanhnien.vn/cac-ung-dung-cai-san-tren-windows-nen-go-bo-185261130104915617.htm
 GPT_MISSING https://genk.vn/apple-ra-mat-bo-suu-tap-red-moi-apple-watch-series-12-airtag-airpods-pro-3-16526113020111695.chn
-GPT_MISSING https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack
 GPT_MISSING https://vnexpress.net/tp-hcm-nen-phat-huy-loi-the-fintech-thay-vi-chay-theo-xu-huong-5150717.html
 GPT_MISSING https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai
 GPT_MISSING https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
 GPT_MISSING https://openai.com/business/customer-stories/netomi-2026
 GPT_MISSING https://openai.com/index/people-must-remain-in-control-of-the-future
 GPT_MISSING https://openai.com/business/customer-stories/smart-biz-it-dots
-GPT_MISSING https://www.anthropic.com/research/server-firmware-vulnerability
-RUN_SUMMARY {"run_id": "20261201-0520-f70a2f", "new_written": 40, "model": "gpt-6-luna", "tokens": {"in": 20631, "cached": 0, "out": 5215}, "est_usd": 0.004671, "d1_calls": 93}
+RUN_SUMMARY {"run_id": "20261202-0045-6f9bb5", "new_written": 154, "model": "gpt-6-luna", "tokens": {"in": 34456, "cached": 0, "out": 21660}, "est_usd": 0.014276, "d1_calls": 229}
