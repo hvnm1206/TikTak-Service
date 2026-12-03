@@ -1,41 +1,23 @@
-SOURCE vnexpress-sohoa items=25 kept=25 errors=0 
-SOURCE genk items=73 kept=63 errors=0 
-SOURCE techcrunch items=40 kept=28 errors=0 
-SOURCE theverge items=20 kept=20 errors=0 
-SOURCE openai items=4 kept=4 errors=0 
-SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=5 kept=5 errors=0 
+SOURCE vnexpress-sohoa items=27 kept=27 errors=0 
+SOURCE genk items=80 kept=66 errors=0 
+SOURCE techcrunch items=40 kept=31 errors=0 
+SOURCE theverge items=20 kept=19 errors=0 
+SOURCE openai items=5 kept=5 errors=0 
+SOURCE anthropic items=2 kept=2 errors=0 
+SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=10 kept=10 errors=0 
-SOURCE mit-tr-ai items=8 kept=8 errors=0 
-SOURCE wired-ai items=9 kept=9 errors=0 
-SOURCE thanhnien-cn items=22 kept=22 errors=0 
+SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE mit-tr-ai items=4 kept=4 errors=0 
+SOURCE wired-ai items=10 kept=10 errors=0 
+SOURCE thanhnien-cn items=23 kept=23 errors=0 
 SOURCE tuoitre-nss items=1 kept=1 errors=0 
-SOURCE hackernews-sec items=22 kept=22 errors=0 
+SOURCE hackernews-sec items=19 kept=19 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
-SOURCE securityweek-ai items=1 kept=1 errors=0 
-SOURCE darkreading items=9 kept=9 errors=0 
-NEW_ARTICLES 176 of pool 252
+SOURCE securityweek-ai items=6 kept=6 errors=0 
+SOURCE darkreading items=7 kept=7 errors=0 
+NEW_ARTICLES 162 of pool 256
+GPT_MISSING https://www.anthropic.com/research/finding-logic-bugs
+GPT_MISSING https://www.anthropic.com/research/wellbeing-ai-use
 GPT_MISSING https://genk.vn/ton-60-gio-do-hop-giay-ve-sinh-ikea-thanh-co-may-steampunk-cuoi-cung-van-phai-keo-tay-165261201144825881.chn
 GPT_MISSING https://genk.vn/bi-an-sau-chiec-mat-na-vang-o-tay-tang-he-lo-vuong-quoc-co-bien-mat-nghin-nam-165261201104556358.chn
-GPT_MISSING https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome
-GPT_MISSING https://www.wired.com/story/youtube-year-end-recaps-generative-ai
-GPT_MISSING https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss
-GPT_MISSING https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday
-GPT_MISSING https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos
-GPT_MISSING https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
-GPT_MISSING https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc
-GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance
-GPT_MISSING https://blog.google/products-and-platforms/products/search/search-services-history-controls
-GPT_MISSING https://genk.vn/chiec-ao-da-10000-usd-bien-thanh-ao-dior-khiem-ton-ong-jensen-huang-thay-doi-hinh-tuong-sau-ngay-tro-lai-nvidia-165261130210421345.chn
-GPT_MISSING https://vnexpress.net/apple-hoi-sinh-dong-san-pham-red-voi-5-thiet-bi-moi-5150735.html
-GPT_MISSING https://genk.vn/3-mon-do-cong-nghe-sam-xong-la-nhe-ca-nguoi-di-dau-cung-thay-tien-165261130165454521.chn
-GPT_MISSING https://thanhnien.vn/cac-ung-dung-cai-san-tren-windows-nen-go-bo-185261130104915617.htm
-GPT_MISSING https://genk.vn/apple-ra-mat-bo-suu-tap-red-moi-apple-watch-series-12-airtag-airpods-pro-3-16526113020111695.chn
-GPT_MISSING https://vnexpress.net/tp-hcm-nen-phat-huy-loi-the-fintech-thay-vi-chay-theo-xu-huong-5150717.html
-GPT_MISSING https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai
-GPT_MISSING https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
-GPT_MISSING https://openai.com/business/customer-stories/netomi-2026
-GPT_MISSING https://openai.com/index/people-must-remain-in-control-of-the-future
-GPT_MISSING https://openai.com/business/customer-stories/smart-biz-it-dots
-RUN_SUMMARY {"run_id": "20261202-0045-6f9bb5", "new_written": 154, "model": "gpt-6-luna", "tokens": {"in": 34456, "cached": 0, "out": 21660}, "est_usd": 0.014276, "d1_calls": 229}
+RUN_SUMMARY {"run_id": "20261203-0120-4041ed", "new_written": 158, "model": "gpt-6-luna", "tokens": {"in": 36345, "cached": 0, "out": 19981}, "est_usd": 0.013625, "d1_calls": 248}
