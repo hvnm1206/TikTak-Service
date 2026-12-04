@@ -1,20 +1,19 @@
-SOURCE vnexpress-sohoa items=29 kept=29 errors=0 
-SOURCE genk items=73 kept=67 errors=0 
-SOURCE techcrunch items=40 kept=31 errors=0 
+SOURCE vnexpress-sohoa items=31 kept=31 errors=0 
+SOURCE genk items=69 kept=64 errors=0 
+SOURCE techcrunch items=40 kept=32 errors=0 
 SOURCE theverge items=20 kept=17 errors=0 
-SOURCE openai items=6 kept=6 errors=0 
-SOURCE anthropic items=3 kept=3 errors=0 
-SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE openai items=5 kept=5 errors=0 
+SOURCE anthropic items=0 kept=0 errors=0 
+SOURCE google-ai items=4 kept=4 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=9 kept=9 errors=0 
+SOURCE zdnet-ai items=8 kept=8 errors=0 
 SOURCE mit-tr-ai items=2 kept=2 errors=0 
-SOURCE wired-ai items=7 kept=7 errors=0 
-SOURCE thanhnien-cn items=27 kept=27 errors=0 
-SOURCE tuoitre-nss items=4 kept=4 errors=0 
-SOURCE hackernews-sec items=19 kept=19 errors=0 
+SOURCE wired-ai items=8 kept=8 errors=0 
+SOURCE thanhnien-cn items=23 kept=23 errors=0 
+SOURCE tuoitre-nss items=5 kept=5 errors=0 
+SOURCE hackernews-sec items=23 kept=23 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
-SOURCE securityweek-ai items=4 kept=4 errors=0 
+SOURCE securityweek-ai items=3 kept=3 errors=0 
 SOURCE darkreading items=9 kept=9 errors=0 
-NEW_ARTICLES 178 of pool 263
-GPT_MISSING https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
-RUN_SUMMARY {"run_id": "20261204-0344-43e5ac", "new_written": 177, "model": "gpt-6-luna", "tokens": {"in": 34792, "cached": 0, "out": 23544}, "est_usd": 0.015251, "d1_calls": 271}
+NEW_ARTICLES 67 of pool 259
+RUN_SUMMARY {"run_id": "20261204-1409-cc80ea", "new_written": 67, "model": "gpt-6-luna", "tokens": {"in": 16795, "cached": 0, "out": 8831}, "est_usd": 0.006095, "d1_calls": 128}
