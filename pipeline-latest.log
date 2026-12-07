@@ -1,19 +1,19 @@
-SOURCE vnexpress-sohoa items=24 kept=24 errors=0 
-SOURCE genk items=69 kept=59 errors=0 
-SOURCE techcrunch items=19 kept=12 errors=0 
-SOURCE theverge items=14 kept=10 errors=0 
-SOURCE openai items=1 kept=1 errors=0 
+SOURCE vnexpress-sohoa items=26 kept=26 errors=0 
+SOURCE genk items=69 kept=61 errors=0 
+SOURCE techcrunch items=29 kept=19 errors=0 
+SOURCE theverge items=12 kept=12 errors=0 
+SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE google-ai items=0 kept=0 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=1 kept=1 errors=0 
-SOURCE mit-tr-ai items=0 kept=0 errors=0 
-SOURCE wired-ai items=2 kept=2 errors=0 
-SOURCE thanhnien-cn items=23 kept=23 errors=0 
-SOURCE tuoitre-nss items=2 kept=2 errors=0 
-SOURCE hackernews-sec items=7 kept=7 errors=0 
-SOURCE bleeping items=9 kept=9 errors=0 
-SOURCE securityweek-ai items=1 kept=1 errors=0 
-SOURCE darkreading items=0 kept=0 errors=0 
-NEW_ARTICLES 52 of pool 161
-RUN_SUMMARY {"run_id": "20261207-0519-1a018e", "new_written": 52, "model": "gpt-6-luna", "tokens": {"in": 10545, "cached": 0, "out": 6459}, "est_usd": 0.004284, "d1_calls": 100}
+SOURCE zdnet-ai items=4 kept=4 errors=0 
+SOURCE mit-tr-ai items=1 kept=1 errors=0 
+SOURCE wired-ai items=1 kept=1 errors=0 
+SOURCE thanhnien-cn items=31 kept=31 errors=0 
+SOURCE tuoitre-nss items=3 kept=3 errors=0 
+SOURCE hackernews-sec items=9 kept=9 errors=0 
+SOURCE bleeping items=13 kept=13 errors=0 
+SOURCE securityweek-ai items=3 kept=3 errors=0 
+SOURCE darkreading items=1 kept=1 errors=0 
+NEW_ARTICLES 84 of pool 194
+RUN_SUMMARY {"run_id": "20261207-1755-dc8e10", "new_written": 84, "model": "gpt-6-luna", "tokens": {"in": 20446, "cached": 0, "out": 10685}, "est_usd": 0.007387, "d1_calls": 150}
