@@ -1,38 +1,19 @@
-SOURCE vnexpress-sohoa items=20 kept=20 errors=0 
-SOURCE genk items=60 kept=50 errors=0 
-SOURCE techcrunch items=26 kept=16 errors=0 
+SOURCE vnexpress-sohoa items=24 kept=24 errors=0 
+SOURCE genk items=69 kept=59 errors=0 
+SOURCE techcrunch items=19 kept=12 errors=0 
 SOURCE theverge items=14 kept=10 errors=0 
 SOURCE openai items=1 kept=1 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=0 kept=0 errors=0 
+SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=2 kept=2 errors=0 
+SOURCE zdnet-ai items=1 kept=1 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
 SOURCE wired-ai items=2 kept=2 errors=0 
-SOURCE thanhnien-cn items=18 kept=18 errors=0 
+SOURCE thanhnien-cn items=23 kept=23 errors=0 
 SOURCE tuoitre-nss items=2 kept=2 errors=0 
 SOURCE hackernews-sec items=7 kept=7 errors=0 
-SOURCE bleeping items=10 kept=10 errors=0 
+SOURCE bleeping items=9 kept=9 errors=0 
 SOURCE securityweek-ai items=1 kept=1 errors=0 
 SOURCE darkreading items=0 kept=0 errors=0 
-NEW_ARTICLES 19 of pool 149
-GPT_MISSING https://vnexpress.net/robot-hinh-nguoi-quan-gia-pho-dien-kha-nang-lon-nguoc-5152846.html
-GPT_MISSING https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation
-GPT_MISSING https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers
-GPT_MISSING https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing
-GPT_MISSING https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers
-GPT_MISSING https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes
-GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
-GPT_MISSING https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline
-GPT_MISSING https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
-GPT_MISSING https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley
-GPT_MISSING https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks
-GPT_MISSING https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis
-GPT_MISSING https://vnexpress.net/gau-nuoc-co-the-song-1-000-nam-tren-sao-hoa-5152326.html
-GPT_MISSING https://genk.vn/to-te-ti-dang-quang-tam-nhin-thuong-hieu-2026-sau-bai-toan-tang-25-khach-mua-lan-dau-165261206212818953.chn
-GPT_MISSING https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible
-GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
-GPT_MISSING https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats
-GPT_MISSING https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data
-GPT_MISSING https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
-RUN_SUMMARY {"run_id": "20261206-2211-9445f8", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 4541, "cached": 0, "out": 14}, "est_usd": 0.000461, "d1_calls": 43}
+NEW_ARTICLES 52 of pool 161
+RUN_SUMMARY {"run_id": "20261207-0519-1a018e", "new_written": 52, "model": "gpt-6-luna", "tokens": {"in": 10545, "cached": 0, "out": 6459}, "est_usd": 0.004284, "d1_calls": 100}
