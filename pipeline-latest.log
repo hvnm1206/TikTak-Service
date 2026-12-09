@@ -1,19 +1,58 @@
-SOURCE vnexpress-sohoa items=36 kept=36 errors=0 
-SOURCE genk items=67 kept=63 errors=0 
-SOURCE techcrunch items=40 kept=28 errors=0 
-SOURCE theverge items=16 kept=13 errors=0 
-SOURCE openai items=1 kept=1 errors=0 
-SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=4 kept=4 errors=0 
+SOURCE vnexpress-sohoa items=33 kept=33 errors=0 
+SOURCE genk items=68 kept=63 errors=0 
+SOURCE techcrunch items=40 kept=26 errors=0 
+SOURCE theverge items=19 kept=16 errors=0 
+SOURCE openai items=3 kept=3 errors=0 
+SOURCE anthropic items=2 kept=2 errors=0 
+SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=6 kept=6 errors=0 
+SOURCE zdnet-ai items=11 kept=11 errors=0 
 SOURCE mit-tr-ai items=3 kept=3 errors=0 
 SOURCE wired-ai items=2 kept=2 errors=0 
 SOURCE thanhnien-cn items=34 kept=34 errors=0 
 SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=14 kept=14 errors=0 
+SOURCE hackernews-sec items=17 kept=17 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
-SOURCE darkreading items=5 kept=5 errors=0 
-NEW_ARTICLES 100 of pool 239
-RUN_SUMMARY {"run_id": "20261208-1731-58ff37", "new_written": 100, "model": "gpt-6-luna", "tokens": {"in": 23887, "cached": 0, "out": 12638}, "est_usd": 0.008708, "d1_calls": 178}
+SOURCE darkreading items=10 kept=10 errors=0 
+NEW_ARTICLES 67 of pool 254
+Traceback (most recent call last):
+  File "/home/runner/work/TikTak-Service/TikTak-Service/news-app/pipeline/daily.py", line 133, in gpt_batch
+    with urllib.request.urlopen(req, timeout=300) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/TikTak-Service/TikTak-Service/news-app/pipeline/daily.py", line 224, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/TikTak-Service/TikTak-Service/news-app/pipeline/daily.py", line 186, in main
+    res, usage, model = gpt_batch(batch, cfg, recent)
+                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/TikTak-Service/TikTak-Service/news-app/pipeline/daily.py", line 136, in gpt_batch
+    raise RuntimeError(f"OPENAI_HTTP {e.code} {e.read()[:300].decode('utf-8', 'replace')}")
+RuntimeError: OPENAI_HTTP 429 {
+  "error": {
+    "code": "credit_balance_exhausted",
+    "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+    "param": null,
+    "type": "insufficient_quota"
+  }
+}
