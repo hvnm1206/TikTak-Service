@@ -1,21 +1,21 @@
-SOURCE vnexpress-sohoa items=33 kept=33 errors=0 
-SOURCE genk items=68 kept=63 errors=0 
-SOURCE techcrunch items=40 kept=26 errors=0 
-SOURCE theverge items=19 kept=16 errors=0 
-SOURCE openai items=3 kept=3 errors=0 
-SOURCE anthropic items=2 kept=2 errors=0 
+SOURCE vnexpress-sohoa items=32 kept=32 errors=0 
+SOURCE genk items=69 kept=61 errors=0 
+SOURCE techcrunch items=40 kept=29 errors=0 
+SOURCE theverge items=20 kept=18 errors=0 
+SOURCE openai items=4 kept=4 errors=0 
+SOURCE anthropic items=3 kept=3 errors=0 
 SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE zdnet-ai items=15 kept=15 errors=0 
 SOURCE mit-tr-ai items=3 kept=3 errors=0 
-SOURCE wired-ai items=2 kept=2 errors=0 
-SOURCE thanhnien-cn items=34 kept=34 errors=0 
-SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=17 kept=17 errors=0 
+SOURCE wired-ai items=4 kept=4 errors=0 
+SOURCE thanhnien-cn items=27 kept=27 errors=0 
+SOURCE tuoitre-nss items=1 kept=1 errors=0 
+SOURCE hackernews-sec items=21 kept=21 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
-SOURCE securityweek-ai items=2 kept=2 errors=0 
+SOURCE securityweek-ai items=0 kept=0 errors=0 
 SOURCE darkreading items=10 kept=10 errors=0 
-NEW_ARTICLES 67 of pool 254
+NEW_ARTICLES 180 of pool 257
 Traceback (most recent call last):
   File "/home/runner/work/TikTak-Service/TikTak-Service/news-app/pipeline/daily.py", line 133, in gpt_batch
     with urllib.request.urlopen(req, timeout=300) as r:
