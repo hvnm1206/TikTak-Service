@@ -1,60 +1,24 @@
-SOURCE vnexpress-sohoa items=27 kept=27 errors=0 
-SOURCE genk items=74 kept=68 errors=0 
-SOURCE techcrunch items=40 kept=31 errors=0 
-SOURCE theverge items=19 kept=16 errors=0 
-SOURCE openai items=7 kept=7 errors=0 
+SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 504: Gateway Timeout
+SOURCE genk items=72 kept=65 errors=0 
+SOURCE techcrunch items=39 kept=30 errors=0 
+SOURCE theverge items=20 kept=19 errors=0 
+SOURCE openai items=6 kept=6 errors=0 
 SOURCE anthropic items=3 kept=3 errors=0 
-SOURCE google-ai items=8 kept=8 errors=0 
+SOURCE google-ai items=9 kept=9 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=13 kept=13 errors=0 
-SOURCE mit-tr-ai items=2 kept=2 errors=0 
-SOURCE wired-ai items=10 kept=10 errors=0 
-SOURCE thanhnien-cn items=27 kept=27 errors=0 
+SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE mit-tr-ai items=1 kept=1 errors=0 
+SOURCE wired-ai items=7 kept=7 errors=0 
+SOURCE thanhnien-cn items=26 kept=26 errors=0 
 SOURCE tuoitre-nss items=4 kept=4 errors=0 
-SOURCE hackernews-sec items=24 kept=24 errors=0 
+SOURCE hackernews-sec items=22 kept=22 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
 SOURCE darkreading items=9 kept=9 errors=0 
-NEW_ARTICLES 152 of pool 276
-GPT_MISSING https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards
-GPT_MISSING https://genk.vn/microsoft-co-ai-duoc-gan-80-fortune-500-su-dung-nhung-doi-ngu-phat-trien-chi-khoang-11-nguoi-165261211103145754.chn
-GPT_MISSING https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
-GPT_MISSING https://genk.vn/startup-world-cup-la-gi-ma-quan-quan-khoi-nghiep-viet-duoc-tinh-ve-sang-san-francisco-165261209135629875.chn
-GPT_MISSING https://genk.vn/samsung-khang-dinh-uy-tin-va-uu-the-cong-nghe-voi-nganh-hang-gia-dung-165261211104135721.chn
-GPT_MISSING https://genk.vn/nguoi-dung-bidv-can-chu-y-thong-bao-moi-truoc-ngay-13-12-165261211023255607.chn
-GPT_MISSING https://vnexpress.net/nha-nuoc-va-cong-dong-xay-cau-de-startup-vuot-qua-thung-lung-chet-5154952.html
-GPT_MISSING https://genk.vn/van-phong-ai-va-nguoi-viet-ngay-cang-kho-phan-biet-ceo-pangram-thua-nhan-diem-yeu-ua-ung-dung-check-var-165261211101424156.chn
-GPT_MISSING https://genk.vn/claude-duet-chinh-thuc-mo-cua-tro-ly-ai-biet-tu-nhan-tin-cho-ban-truoc-165261211100125717.chn
-GPT_MISSING https://thanhnien.vn/nam-2027-se-kho-tim-mua-smartphone-hon-185261129140621288.htm
-GPT_MISSING https://vnexpress.net/robot-hinh-nguoi-ty-thi-tai-co-so-spacex-5154763.html
-GPT_MISSING https://genk.vn/mua-sam-thong-minh-cung-vikki-digital-bank-san-uu-dai-va-giai-thuong-tien-ty-165261211094009172.chn
-GPT_MISSING https://genk.vn/bi-an-tuoi-tho-duoc-giai-dap-microsoft-cai-san-do-min-xep-bai-tren-windows-de-lam-gi-16526121102430026.chn
-GPT_MISSING https://genk.vn/xe-ga-quoc-dan-gia-chi-27-trieu-dong-ra-mat-ban-nang-cap-trang-bi-xin-xo-de-thay-the-honda-vision-165261211022922028.chn
-GPT_MISSING https://thanhnien.vn/danh-sach-dien-thoai-samsung-galaxy-ngung-nhan-cap-nhat-trong-nam-2027-185261209095504697.htm
-GPT_MISSING https://genk.vn/huawei-freebuds-7-ra-mat-thiet-ke-moi-van-co-chong-on-pin-42-gio-165261210202812077.chn
-GPT_MISSING https://genk.vn/techfest-2026-lan-dau-vinh-danh-ky-lan-cong-nghe-viet-nam-dang-co-nhung-ky-lan-nao-165261209141657719.chn
-GPT_MISSING https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video
-GPT_MISSING https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm
-GPT_MISSING https://genk.vn/samsung-smartplan-ra-mat-tai-viet-nam-tra-gop-co-dinh-hang-thang-kem-cham-soc-den-3-nam-165261211082011234.chn
-GPT_MISSING https://genk.vn/chi-can-cau-lenh-don-gian-ai-tren-oppo-giup-doi-mau-toc-thay-trang-phuc-va-them-anh-sang-studio-165261211012146255.chn
-GPT_MISSING https://thanhnien.vn/microsoft-giup-laptop-windows-11-thuc-day-nhanh-hon-ma-khong-hao-pin-185261210105910836.htm
-GPT_MISSING https://tuoitre.vn/openai-tuyen-bo-ai-giai-bai-toan-tram-nam-con-nguoi-sap-mat-kha-nang-kiem-chung-100261211003401878.htm
-GPT_MISSING https://www.theverge.com/games/1054313/bioshock-memento-mori-remake
-GPT_MISSING https://thanhnien.vn/solitaire-va-do-min-tren-windows-hoa-ra-khong-chi-de-giai-tri-185261210134054971.htm
-GPT_MISSING https://genk.vn/hom-nay-techfest-2026-chinh-thuc-khai-mac-lich-3-ngay-di-dau-xem-gi-quanh-ho-guom-165261211081343979.chn
-GPT_MISSING https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html
-GPT_MISSING https://genk.vn/cong-nghe-thay-doi-ky-nang-cung-co-han-su-dung-16526121017013547.chn
-GPT_MISSING https://genk.vn/co-2-tieng-di-techfest-lo-trinh-4-chang-qua-robot-cong-nghe-viet-do-thu-cong-va-xe-165261209134705866.chn
-GPT_MISSING https://genk.vn/bi-lo-gan-2000-doan-chat-quan-chuc-my-muoi-mat-vi-nho-chatgpt-sua-van-ban-cho-do-giong-pham-luat-165261211081246788.chn
-GPT_MISSING https://genk.vn/hai-cong-ty-panasonic-vao-danh-sach-csi-100-nam-2026-tiep-noi-lo-trinh-san-xuat-xanh-tai-viet-nam-16526121108020352.chn
-GPT_MISSING https://genk.vn/dai-tiec-sale-1212-smartphone-giam-den-10-trieu-dong-165261211102250528.chn
-GPT_MISSING https://thanhnien.vn/pin-natri-ion-chiu-bien-lua-suot-22-gio-ma-khong-chay-lan-185261210175424688.htm
-GPT_MISSING https://genk.vn/nghien-cuu-cua-harvard-boc-tran-su-that-chua-day-3-nguoi-my-chiu-moc-vi-mua-goi-ai-165261211080245545.chn
-GPT_MISSING https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html
-GPT_MISSING https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html
-GPT_MISSING https://genk.vn/viettel-va-muc-tieu-ai-chu-quyen-tu-ha-tang-gpu-den-nhung-trung-tam-du-lieu-hang-tram-mw-165261211081453675.chn
+NEW_ARTICLES 129 of pool 239
 GPT_MISSING https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely
 GPT_MISSING https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china
-GPT_MISSING https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html
-GPT_MISSING https://www.anthropic.com/research/working-papers/2026-04
-RUN_SUMMARY {"run_id": "20261211-0459-418302", "new_written": 111, "model": "gpt-6-luna", "tokens": {"in": 31407, "cached": 0, "out": 13986}, "est_usd": 0.010134, "d1_calls": 175}
+GPT_MISSING https://openai.com/business/customer-stories/mozilla-firefox-security
+GPT_MISSING https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4
+GPT_MISSING https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
+RUN_SUMMARY {"run_id": "20261211-2241-363101", "new_written": 124, "model": "gpt-6-luna", "tokens": {"in": 31437, "cached": 0, "out": 15875}, "est_usd": 0.011081, "d1_calls": 192}
