@@ -1,24 +1,20 @@
 SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 504: Gateway Timeout
-SOURCE genk items=72 kept=65 errors=0 
-SOURCE techcrunch items=39 kept=30 errors=0 
-SOURCE theverge items=20 kept=19 errors=0 
-SOURCE openai items=6 kept=6 errors=0 
-SOURCE anthropic items=3 kept=3 errors=0 
-SOURCE google-ai items=9 kept=9 errors=0 
+SOURCE genk items=69 kept=64 errors=0 
+SOURCE techcrunch items=35 kept=25 errors=0 
+SOURCE theverge items=20 kept=17 errors=0 
+SOURCE openai items=4 kept=4 errors=0 
+SOURCE anthropic items=0 kept=0 errors=0 
+SOURCE google-ai items=8 kept=8 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=11 kept=11 errors=0 
 SOURCE mit-tr-ai items=1 kept=1 errors=0 
-SOURCE wired-ai items=7 kept=7 errors=0 
-SOURCE thanhnien-cn items=26 kept=26 errors=0 
-SOURCE tuoitre-nss items=4 kept=4 errors=0 
-SOURCE hackernews-sec items=22 kept=22 errors=0 
+SOURCE wired-ai items=6 kept=6 errors=0 
+SOURCE thanhnien-cn items=22 kept=22 errors=0 
+SOURCE tuoitre-nss items=5 kept=5 errors=0 
+SOURCE hackernews-sec items=19 kept=19 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
-SOURCE darkreading items=9 kept=9 errors=0 
-NEW_ARTICLES 129 of pool 239
-GPT_MISSING https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely
-GPT_MISSING https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china
-GPT_MISSING https://openai.com/business/customer-stories/mozilla-firefox-security
-GPT_MISSING https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4
+SOURCE darkreading items=7 kept=7 errors=0 
+NEW_ARTICLES 54 of pool 216
 GPT_MISSING https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
-RUN_SUMMARY {"run_id": "20261211-2241-363101", "new_written": 124, "model": "gpt-6-luna", "tokens": {"in": 31437, "cached": 0, "out": 15875}, "est_usd": 0.011081, "d1_calls": 192}
+RUN_SUMMARY {"run_id": "20261212-1301-9a8849", "new_written": 53, "model": "gpt-6-luna", "tokens": {"in": 14727, "cached": 0, "out": 6905}, "est_usd": 0.004925, "d1_calls": 102}
