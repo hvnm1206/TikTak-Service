@@ -1,20 +1,59 @@
-SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 504: Gateway Timeout
-SOURCE genk items=69 kept=64 errors=0 
-SOURCE techcrunch items=35 kept=25 errors=0 
-SOURCE theverge items=20 kept=17 errors=0 
-SOURCE openai items=4 kept=4 errors=0 
+SOURCE vnexpress-sohoa items=28 kept=28 errors=0 
+SOURCE genk items=69 kept=61 errors=0 
+SOURCE techcrunch items=26 kept=17 errors=0 
+SOURCE theverge items=16 kept=12 errors=0 
+SOURCE openai items=1 kept=1 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=8 kept=8 errors=0 
+SOURCE google-ai items=2 kept=2 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE zdnet-ai items=7 kept=7 errors=0 
 SOURCE mit-tr-ai items=1 kept=1 errors=0 
-SOURCE wired-ai items=6 kept=6 errors=0 
-SOURCE thanhnien-cn items=22 kept=22 errors=0 
-SOURCE tuoitre-nss items=5 kept=5 errors=0 
-SOURCE hackernews-sec items=19 kept=19 errors=0 
-SOURCE bleeping items=15 kept=15 errors=0 
-SOURCE securityweek-ai items=2 kept=2 errors=0 
-SOURCE darkreading items=7 kept=7 errors=0 
-NEW_ARTICLES 54 of pool 216
-GPT_MISSING https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
-RUN_SUMMARY {"run_id": "20261212-1301-9a8849", "new_written": 53, "model": "gpt-6-luna", "tokens": {"in": 14727, "cached": 0, "out": 6905}, "est_usd": 0.004925, "d1_calls": 102}
+SOURCE wired-ai items=2 kept=2 errors=0 
+SOURCE thanhnien-cn items=20 kept=20 errors=0 
+SOURCE tuoitre-nss items=3 kept=3 errors=0 
+SOURCE hackernews-sec items=14 kept=14 errors=0 
+SOURCE bleeping items=14 kept=14 errors=0 
+SOURCE securityweek-ai items=1 kept=1 errors=0 
+SOURCE darkreading items=3 kept=3 errors=0 
+NEW_ARTICLES 75 of pool 196
+GPT_MISSING https://genk.vn/belkin-ra-mat-pin-du-phong-10000mah-kiem-cu-sac-nhanh-65w-165261213105544627.chn
+GPT_MISSING https://genk.vn/thu-cap-ram-kingston-16-gb-cung-ssd-1-tb-tren-dan-pc-cau-hinh-vua-tui-tien-nam-2026-con-du-dung-16526121312034174.chn
+GPT_MISSING https://genk.vn/cong-chua-samsung-dau-quan-cho-google-165261213114142834.chn
+GPT_MISSING https://genk.vn/lady-gaga-hoa-than-thanh-sinh-vat-bi-an-trong-the-witcher-4-16526121310544125.chn
+GPT_MISSING https://vnexpress.net/cuon-sach-bi-an-hon-100-nam-khong-the-giai-ma-5155157.html
+GPT_MISSING https://genk.vn/iphone-21-pro-co-the-co-tinh-nang-chong-nhin-trom-nhu-samsung-165261213105314002.chn
+GPT_MISSING https://thanhnien.vn/samsung-dua-ra-y-tuong-tao-bao-cho-dien-thoai-gap-185261212171511142.htm
+GPT_MISSING https://genk.vn/xiaomi-vua-co-flagship-man-hinh-nho-manh-nhat-the-gioi-165261213112446329.chn
+GPT_MISSING https://genk.vn/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn
+GPT_MISSING https://genk.vn/chan-dong-cac-nha-khoa-hoc-my-che-tao-polymer-song-tu-lon-len-moc-lai-phan-bi-dut-va-tang-do-cung-gap-100-lan-165261213093740594.chn
+GPT_MISSING https://vnexpress.net/ha-noi-thanh-lap-quy-cho-doi-moi-sang-tao-5155562.html
+GPT_MISSING https://genk.vn/di-bo-ve-ban-do-cho-apple-kiem-hon-800000-dong-gio-165261213025814242.chn
+GPT_MISSING https://vnexpress.net/may-loc-khong-khi-co-loi-loc-hepa-h14-do-ben-5-nam-5155495.html
+GPT_MISSING https://genk.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn
+GPT_MISSING https://thanhnien.vn/co-che-moi-tren-iphone-khien-nguoi-mua-tra-gop-phai-de-chung-185261212155055409.htm
+GPT_MISSING https://genk.vn/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn
+GPT_MISSING https://genk.vn/ceo-openai-sam-altman-startup-chi-3-nguoi-cung-doi-quan-ai-agent-la-hinh-anh-cua-nen-kinh-te-tuong-lai-16526121308171073.chn
+GPT_MISSING https://genk.vn/link-sach-bi-sua-thanh-web-18-thu-vien-sach-mien-phi-lon-nhat-the-gioi-sap-19-ngay-165261213081608645.chn
+GPT_MISSING https://thanhnien.vn/5-sai-lam-khi-sac-lam-giam-tuoi-tho-pin-dien-thoai-185261130111225627.htm
+GPT_MISSING https://thanhnien.vn/iphone-duo-da-vuot-moc-1-trieu-lan-gap-mo-lien-tuc-18526121209245531.htm
+GPT_MISSING https://vnexpress.net/startup-giai-quyet-van-de-cap-thiet-se-tang-kha-nang-goi-von-5155461.html
+GPT_MISSING https://thanhnien.vn/lo-tinh-nang-chong-nhin-trom-privacy-island-tren-iphone-21-18526121210103631.htm
+GPT_MISSING https://vnexpress.net/tien-si-viet-dung-ba-trai-cay-tao-sua-chua-synbiotic-5154344.html
+GPT_MISSING https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party
+GPT_MISSING https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor
+GPT_MISSING https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats
+GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+GPT_MISSING https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts
+GPT_MISSING https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era
+GPT_MISSING https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
+GPT_MISSING https://genk.vn/laptop-14-inch-hiem-hoi-nhe-chi-888g-co-ban-chinh-hang-gia-24-trieu-dong-165261212235953847.chn
+GPT_MISSING https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers
+GPT_MISSING https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities
+GPT_MISSING https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown
+GPT_MISSING https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+GPT_MISSING https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
+GPT_MISSING https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models
+GPT_MISSING https://genk.vn/apple-len-ke-hoach-khai-tu-iphone-air-165261212235224346.chn
+GPT_MISSING https://vnexpress.net/nam-2027-co-the-nong-nhat-trong-lich-su-5155022.html
+GPT_MISSING https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books
+RUN_SUMMARY {"run_id": "20261213-0546-f1c864", "new_written": 35, "model": "gpt-6-luna", "tokens": {"in": 12921, "cached": 0, "out": 4184}, "est_usd": 0.003384, "d1_calls": 84}
