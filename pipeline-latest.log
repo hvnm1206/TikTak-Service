@@ -1,19 +1,59 @@
-SOURCE vnexpress-sohoa items=21 kept=21 errors=0 
+SOURCE vnexpress-sohoa items=19 kept=19 errors=0 
 SOURCE genk items=68 kept=64 errors=0 
 SOURCE techcrunch items=40 kept=30 errors=0 
-SOURCE theverge items=19 kept=17 errors=0 
-SOURCE openai items=8 kept=8 errors=0 
-SOURCE anthropic items=1 kept=1 errors=0 
-SOURCE google-ai items=10 kept=10 errors=0 
+SOURCE theverge items=19 kept=16 errors=0 
+SOURCE openai items=6 kept=6 errors=0 
+SOURCE anthropic items=0 kept=0 errors=0 
+SOURCE google-ai items=12 kept=12 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=16 kept=16 errors=0 
-SOURCE mit-tr-ai items=5 kept=5 errors=0 
+SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE mit-tr-ai items=4 kept=4 errors=0 
 SOURCE wired-ai items=4 kept=4 errors=0 
 SOURCE thanhnien-cn items=26 kept=26 errors=0 
 SOURCE tuoitre-nss items=4 kept=4 errors=0 
-SOURCE hackernews-sec items=18 kept=18 errors=0 
+SOURCE hackernews-sec items=20 kept=20 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
-SOURCE darkreading items=11 kept=11 errors=0 
-NEW_ARTICLES 117 of pool 262
-RUN_SUMMARY {"run_id": "20261216-1629-8acb4a", "new_written": 117, "model": "gpt-6-luna", "tokens": {"in": 24895, "cached": 0, "out": 14870}, "est_usd": 0.009924, "d1_calls": 188}
+SOURCE darkreading items=10 kept=10 errors=0 
+NEW_ARTICLES 48 of pool 253
+GPT_MISSING https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply
+GPT_MISSING https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds
+GPT_MISSING https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers
+GPT_MISSING https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california
+GPT_MISSING https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks
+GPT_MISSING https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model
+GPT_MISSING https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale
+GPT_MISSING https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x
+GPT_MISSING https://research.google/blog/building-planetary-resilience-against-disease-outbreaks
+GPT_MISSING https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details
+GPT_MISSING https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai
+GPT_MISSING https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident
+GPT_MISSING https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help
+GPT_MISSING https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts
+GPT_MISSING https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age
+GPT_MISSING https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline
+GPT_MISSING https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem
+GPT_MISSING https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us
+GPT_MISSING https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder
+GPT_MISSING https://www.theverge.com/entertainment/1057402/avengers-doomsday-review
+GPT_MISSING https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
+GPT_MISSING https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search
+GPT_MISSING https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1
+GPT_MISSING https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks
+GPT_MISSING https://www.zdnet.com/health/ask-strava-beta-chat-data-insights
+GPT_MISSING https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+GPT_MISSING https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b
+GPT_MISSING https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks
+GPT_MISSING https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden
+GPT_MISSING https://www.theverge.com/reviews/691319/best-switch-2-cases
+GPT_MISSING https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
+GPT_MISSING https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands
+GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+GPT_MISSING https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months
+GPT_MISSING https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app
+GPT_MISSING https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement
+GPT_MISSING https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local
+GPT_MISSING https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
+GPT_MISSING https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says
+RUN_SUMMARY {"run_id": "20261216-2338-b990d4", "new_written": 8, "model": "gpt-6-luna", "tokens": {"in": 14758, "cached": 0, "out": 1218}, "est_usd": 0.002085, "d1_calls": 54}
