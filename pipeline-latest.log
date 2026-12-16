@@ -1,19 +1,59 @@
-SOURCE vnexpress-sohoa items=20 kept=20 errors=0 
-SOURCE genk items=71 kept=62 errors=0 
-SOURCE techcrunch items=30 kept=22 errors=0 
-SOURCE theverge items=19 kept=14 errors=0 
-SOURCE openai items=7 kept=7 errors=0 
-SOURCE anthropic items=3 kept=3 errors=0 
-SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE vnexpress-sohoa items=22 kept=22 errors=0 
+SOURCE genk items=69 kept=63 errors=0 
+SOURCE techcrunch items=38 kept=27 errors=0 
+SOURCE theverge items=19 kept=15 errors=0 
+SOURCE openai items=8 kept=8 errors=0 
+SOURCE anthropic items=11 kept=11 errors=0 
+SOURCE google-ai items=8 kept=8 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=9 kept=9 errors=0 
+SOURCE zdnet-ai items=13 kept=13 errors=0 
 SOURCE mit-tr-ai items=3 kept=3 errors=0 
 SOURCE wired-ai items=5 kept=5 errors=0 
-SOURCE thanhnien-cn items=32 kept=32 errors=0 
-SOURCE tuoitre-nss items=4 kept=4 errors=0 
-SOURCE hackernews-sec items=11 kept=11 errors=0 
-SOURCE bleeping items=14 kept=14 errors=0 
-SOURCE securityweek-ai items=1 kept=1 errors=0 
-SOURCE darkreading items=3 kept=3 errors=0 
-NEW_ARTICLES 157 of pool 220
-RUN_SUMMARY {"run_id": "20261215-0910-c5496b", "new_written": 157, "model": "gpt-6-luna", "tokens": {"in": 28196, "cached": 0, "out": 19888}, "est_usd": 0.012764, "d1_calls": 242}
+SOURCE thanhnien-cn items=29 kept=29 errors=0 
+SOURCE tuoitre-nss items=6 kept=6 errors=0 
+SOURCE hackernews-sec items=19 kept=19 errors=0 
+SOURCE bleeping items=15 kept=15 errors=0 
+SOURCE securityweek-ai items=3 kept=3 errors=0 
+SOURCE darkreading items=8 kept=8 errors=0 
+NEW_ARTICLES 137 of pool 265
+GPT_MISSING https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+GPT_MISSING https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks
+GPT_MISSING https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
+GPT_MISSING https://www.zdnet.com/tech/more-refurbished-ram-phones-2027
+GPT_MISSING https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions
+GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform
+GPT_MISSING https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks
+GPT_MISSING https://genk.vn/tu-cong-nghe-quoc-phong-den-tammi-chung-mot-khat-vong-lam-chu-cong-nghe-viet-165261215212821386.chn
+GPT_MISSING https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china
+GPT_MISSING https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays
+GPT_MISSING https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant
+GPT_MISSING https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026
+GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch
+GPT_MISSING https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack
+GPT_MISSING https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+GPT_MISSING https://genk.vn/fujifilm-dung-vibe-code-phan-mem-may-anh-nua-165261215195339077.chn
+GPT_MISSING https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools
+GPT_MISSING https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026
+GPT_MISSING https://genk.vn/hai-cau-lenh-45-phut-gpt-63-tao-game-kinh-di-kieu-dead-space-co-ca-man-dau-trum-ma-chi-nang-28mb-165261215203830173.chn
+GPT_MISSING https://genk.vn/han-quoc-chinh-thuc-cung-cap-dich-vu-ai-mien-phi-cho-toan-dan-tu-15-12-165261215203443978.chn
+GPT_MISSING https://genk.vn/thanh-nhan-dai-ke-khu-kho-5-mon-vo-tri-toi-mua-bua-hoa-ra-lai-rat-duoc-viec-165261215122428769.chn
+GPT_MISSING https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus
+GPT_MISSING https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses
+GPT_MISSING https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct
+GPT_MISSING https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
+GPT_MISSING https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+GPT_MISSING https://tuoitre.vn/trai-nghiem-khu-trung-bay-la-chan-thep-loi-cong-nghe-cua-bo-cong-an-100261215180447389.htm
+GPT_MISSING https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android
+GPT_MISSING https://genk.vn/sau-15-nam-lanh-dao-apple-noi-ve-siri-ai-day-la-siri-ma-chung-toi-luon-mong-muon-165261215152205735.chn
+GPT_MISSING https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os
+GPT_MISSING https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china
+GPT_MISSING https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how
+GPT_MISSING https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents
+GPT_MISSING https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras
+GPT_MISSING https://thanhnien.vn/google-gemini-mien-phi-them-cong-cu-tro-giup-huu-ich-185261215160645525.htm
+GPT_MISSING https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks
+GPT_MISSING https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
+GPT_MISSING https://genk.vn/sap-ra-mat-dien-thoai-cuc-gach-nang-77-g-co-man-hinh-amoled-va-goi-video-qua-4g-165261215172304763.chn
+GPT_MISSING https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks
+GPT_MISSING https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+RUN_SUMMARY {"run_id": "20261216-0525-80bb11", "new_written": 97, "model": "gpt-6-luna", "tokens": {"in": 28475, "cached": 0, "out": 12904}, "est_usd": 0.0093, "d1_calls": 165}
