@@ -1,19 +1,55 @@
-SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 503: Service Unavailable
+SOURCE vnexpress-sohoa items=24 kept=24 errors=0 
 SOURCE genk items=76 kept=67 errors=0 
-SOURCE techcrunch items=40 kept=27 errors=0 
-SOURCE theverge items=19 kept=18 errors=0 
-SOURCE openai items=2 kept=2 errors=0 
-SOURCE anthropic items=1 kept=1 errors=0 
-SOURCE google-ai items=7 kept=7 errors=0 
+SOURCE techcrunch items=40 kept=26 errors=0 
+SOURCE theverge items=16 kept=15 errors=0 
+SOURCE openai items=6 kept=6 errors=0 
+SOURCE anthropic items=2 kept=2 errors=0 
+SOURCE google-ai items=7 kept=7 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
-SOURCE zdnet-ai items=11 kept=11 errors=0 
+SOURCE zdnet-ai items=12 kept=12 errors=0 
 SOURCE mit-tr-ai items=1 kept=1 errors=0 
 SOURCE wired-ai items=10 kept=10 errors=0 
 SOURCE thanhnien-cn items=20 kept=20 errors=0 
 SOURCE tuoitre-nss items=2 kept=2 errors=0 
-SOURCE hackernews-sec items=30 kept=30 errors=0 
+SOURCE hackernews-sec items=27 kept=27 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
 SOURCE darkreading items=9 kept=9 errors=0 
-NEW_ARTICLES 43 of pool 232
-RUN_SUMMARY {"run_id": "20261218-1539-d29c3c", "new_written": 43, "model": "gpt-6-luna", "tokens": {"in": 16988, "cached": 0, "out": 5568}, "est_usd": 0.004483, "d1_calls": 94}
+NEW_ARTICLES 36 of pool 255
+GPT_MISSING https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat
+GPT_MISSING https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
+GPT_MISSING https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
+GPT_MISSING https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales
+GPT_MISSING https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site
+GPT_MISSING https://research.google/blog/mathematical-proof-discovery-with-gemini
+GPT_MISSING https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay
+GPT_MISSING https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt
+GPT_MISSING https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks
+GPT_MISSING https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack
+GPT_MISSING https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents
+GPT_MISSING https://www.zdnet.com/innovation/openai-smart-speaker-more-delays
+GPT_MISSING https://www.zdnet.com/tech/podtunes-app-turn-iphone-classic-ipod
+GPT_MISSING https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+GPT_MISSING https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+GPT_MISSING https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time
+GPT_MISSING https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern
+GPT_MISSING https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html
+GPT_MISSING https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch
+GPT_MISSING https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer
+GPT_MISSING https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop
+GPT_MISSING https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
+GPT_MISSING https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review
+GPT_MISSING https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare
+GPT_MISSING https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html
+GPT_MISSING https://vnexpress.net/startup-my-hung-chi-trich-khi-tung-dich-vu-sa-thai-nhan-vien-5157760.html
+GPT_MISSING https://vnexpress.net/thieu-kien-thuc-so-huu-tri-tue-doanh-nghiep-co-the-doi-mat-rui-ro-5157737.html
+GPT_MISSING https://openai.com/index/human-oversight-of-ai-research
+GPT_MISSING https://vnexpress.net/samsung-ra-mat-tu-lanh-4-canh-co-ngan-chinh-nhiet-do-linh-hoat-5157699.html
+GPT_MISSING https://openai.com/index/how-we-built-intelligent-ui
+GPT_MISSING https://openai.com/index/introducing-gpt-live-1-2
+GPT_MISSING https://vnexpress.net/sep-anthropic-ai-dang-dinh-hinh-lich-su-nhan-loai-5157549.html
+GPT_MISSING https://openai.com/index/market-beyond-your-means
+GPT_MISSING https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean
+GPT_MISSING https://www.anthropic.com/research/progress-on-flashprove
+GPT_MISSING https://www.anthropic.com/research/working-papers/2026-05
+RUN_SUMMARY {"run_id": "20261218-2126-968089", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 8812, "cached": 0, "out": 14}, "est_usd": 0.000888, "d1_calls": 46}
