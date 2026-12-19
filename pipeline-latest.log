@@ -1,19 +1,21 @@
 SOURCE vnexpress-sohoa items=21 kept=21 errors=0 
 SOURCE genk items=75 kept=64 errors=0 
-SOURCE techcrunch items=32 kept=21 errors=0 
-SOURCE theverge items=19 kept=14 errors=0 
+SOURCE techcrunch items=25 kept=17 errors=0 
+SOURCE theverge items=18 kept=13 errors=0 
 SOURCE openai items=7 kept=7 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE google-ai items=4 kept=4 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=5 kept=5 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
-SOURCE wired-ai items=7 kept=7 errors=0 
+SOURCE wired-ai items=6 kept=6 errors=0 
 SOURCE thanhnien-cn items=22 kept=22 errors=0 
 SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=16 kept=16 errors=0 
-SOURCE bleeping items=12 kept=12 errors=0 
+SOURCE hackernews-sec items=15 kept=15 errors=0 
+SOURCE bleeping items=11 kept=11 errors=0 
 SOURCE securityweek-ai items=1 kept=1 errors=0 
-SOURCE darkreading items=7 kept=7 errors=0 
-NEW_ARTICLES 9 of pool 214
-RUN_SUMMARY {"run_id": "20261219-2043-f60c78", "new_written": 9, "model": "gpt-6-luna", "tokens": {"in": 5503, "cached": 0, "out": 1145}, "est_usd": 0.001123, "d1_calls": 55}
+SOURCE darkreading items=5 kept=5 errors=0 
+NEW_ARTICLES 2 of pool 204
+GPT_MISSING https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html
+GPT_MISSING https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban
+RUN_SUMMARY {"run_id": "20261219-2339-044930", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 4497, "cached": 0, "out": 14}, "est_usd": 0.000457, "d1_calls": 44}
