@@ -1,21 +1,44 @@
 SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 503: Service Unavailable
-SOURCE genk items=74 kept=63 errors=0 
+SOURCE genk items=74 kept=64 errors=0 
 SOURCE techcrunch items=20 kept=14 errors=0 
-SOURCE theverge items=17 kept=12 errors=0 
+SOURCE theverge items=16 kept=11 errors=0 
 SOURCE openai items=3 kept=3 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE google-ai items=4 kept=4 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=5 kept=5 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
 SOURCE wired-ai items=6 kept=6 errors=0 
-SOURCE thanhnien-cn items=22 kept=22 errors=0 
-SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=15 kept=15 errors=0 
+SOURCE thanhnien-cn items=21 kept=21 errors=0 
+SOURCE tuoitre-nss items=2 kept=2 errors=0 
+SOURCE hackernews-sec items=10 kept=10 errors=0 
 SOURCE bleeping items=11 kept=11 errors=0 
 SOURCE securityweek-ai items=1 kept=1 errors=0 
 SOURCE darkreading items=4 kept=4 errors=0 
-NEW_ARTICLES 10 of pool 173
+NEW_ARTICLES 33 of pool 166
+GPT_MISSING https://genk.vn/xiaomi-ra-mat-den-pin-gia-hon-500000d-chieu-xa-toi-410-met-165261220152716851.chn
+GPT_MISSING https://genk.vn/khong-uong-mot-giot-xang-xe-dien-y-lambretta-elettra-s-ra-mat-thai-lan-165261220132640454.chn
+GPT_MISSING https://genk.vn/phong-ve-viet-tuan-nay-mot-bom-tan-nuot-gan-tron-suat-chieu-phim-viet-tho-oxy-165261220132250022.chn
+GPT_MISSING https://genk.vn/dang-dung-galaxy-s24-ultra-nen-len-doi-s26-ultra-gia-25-trieu-hay-cho-s27-ultra-165261220141745597.chn
+GPT_MISSING https://genk.vn/xe-ga-yamaha-nang-chi-100-kg-nhung-cop-rong-375-lit-do-day-binh-di-gan-285-km-16526122013254582.chn
+GPT_MISSING https://thanhnien.vn/google-ra-mat-gemini-helium-nhanh-va-re-hon-cho-tac-vu-nang-18526122012081898.htm
+GPT_MISSING https://genk.vn/huong-dan-dang-ky-nguoi-phu-thuoc-tren-etax-mobile-truoc-han-31-12-1652612201419005.chn
+GPT_MISSING https://thanhnien.vn/microsoft-xac-nhan-thay-doi-lon-tren-windows-11-27h2-185261220123827154.htm
+GPT_MISSING https://genk.vn/vi-sao-avengers-doomsday-bi-che-van-pha-ky-luc-165261220132259624.chn
+GPT_MISSING https://genk.vn/softears-rsz-ra-mat-iem-5-driver-ket-hop-3-loai-man-loa-dynamic-ba-va-mems-gia-gan-11-trieu-165261220114410311.chn
+GPT_MISSING https://genk.vn/viettel-ra-ai-hieu-tieng-viet-thang-deepseek-trong-bai-thi-luat-165261219184224274.chn
+GPT_MISSING https://genk.vn/lo-anh-thuc-te-doi-thu-iphone-duo-cua-motorola-thiet-ke-nho-gon-man-hinh-165hz-165261220104844638.chn
+GPT_MISSING https://genk.vn/benh-vien-co-his-crm-ho-tro-quan-ly-benh-nhan-the-nao-165261220121055996.chn
+GPT_MISSING https://genk.vn/ho-so-khach-hang-360-do-tren-crm-ho-tro-ban-cheo-165261220120912619.chn
+GPT_MISSING https://genk.vn/phu-kin-2270-tam-pin-mat-troi-toa-nha-sun-rock-tai-dai-loan-tao-bao-nhieu-dien-moi-nam-165261220104938207.chn
+GPT_MISSING https://genk.vn/mu-do-dien-nao-cho-cho-sap-ra-mat-ces-2027-nhan-dien-tam-trang-chinh-xac-86-165261220104742229.chn
+GPT_MISSING https://genk.vn/lo-anh-thuc-te-hmd-solo-2-mau-cam-pin-7000mah-ram-8gb-du-kien-ra-mat-thang-2-2027-165261220104644558.chn
+GPT_MISSING https://genk.vn/roi-tu-do-cao-3-met-khong-vo-pin-10080mah-dung-5-nam-redmi-note-18-pro-max-co-gi-165261220104526456.chn
+GPT_MISSING https://genk.vn/redmi-pad-3-ra-mat-voi-vien-pin-10000mah-va-cac-tinh-nang-hoc-tap-ai-1652612201044238.chn
+GPT_MISSING https://thanhnien.vn/microsoft-sua-loi-may-tinh-windows-cu-khong-duoc-bao-ve-truoc-virus-185261219104724382.htm
+GPT_MISSING https://genk.vn/nhan-iphone-18-pro-max-256g-nhung-phai-chuyen-khoan-nop-89-trieu-dong-tien-thue-cong-an-ha-noi-lap-tuc-vao-cuoc-1652612200154032.chn
+GPT_MISSING https://genk.vn/loat-tinh-nang-tren-samsung-ai-tv-giup-nguoi-viet-don-tet-lon-nhu-y-165261220095458496.chn
+GPT_MISSING https://genk.vn/cho-ai-di-hoc-ho-roi-lay-duoc-bang-lap-trinh-vien-noi-toi-chang-hoc-duoc-gi-165261220025535842.chn
 GPT_MISSING https://genk.vn/tat-ca-nguoi-dan-dang-su-dung-dien-tren-ca-nuoc-chu-y-quy-dinh-moi-nhat-duoc-bo-sung-tu-1-6-2027-165261220015158291.chn
 GPT_MISSING https://genk.vn/oneplus-ban-dien-thoai-pin-9000mah-camera-200mp-man-hinh-185hz-gia-tot-nhung-nguoi-viet-muon-mua-cung-kho-165261220004954176.chn
 GPT_MISSING https://thanhnien.vn/dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-phap-ly-185261219105708245.htm
@@ -25,5 +48,4 @@ GPT_MISSING https://genk.vn/bao-dong-do-tu-microsoft-ai-da-bat-dau-giao-tiep-voi
 GPT_MISSING https://thanhnien.vn/robot-hinh-nguoi-trung-quoc-gay-kinh-ngac-voi-cu-lon-ba-vong-khong-can-lay-da-185261220002310885.htm
 GPT_MISSING https://genk.vn/dung-ai-tan-cong-mang-tin-tac-khien-tap-doan-sieu-thi-mat-3000-ty-sau-6-ngay-165261220081434566.chn
 GPT_MISSING https://thanhnien.vn/dau-la-smartphone-android-giong-iphone-duo-nhat-hien-nay-185261217151711572.htm
-GPT_MISSING https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban
-RUN_SUMMARY {"run_id": "20261220-0254-71381b", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 4947, "cached": 0, "out": 14}, "est_usd": 0.000502, "d1_calls": 44}
+RUN_SUMMARY {"run_id": "20261220-0853-03fa55", "new_written": 1, "model": "gpt-6-luna", "tokens": {"in": 6602, "cached": 0, "out": 231}, "est_usd": 0.000776, "d1_calls": 45}
