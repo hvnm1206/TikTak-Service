@@ -1,10 +1,10 @@
-SOURCE vnexpress-sohoa items=21 kept=21 errors=0 
-SOURCE genk items=75 kept=64 errors=0 
-SOURCE techcrunch items=25 kept=17 errors=0 
-SOURCE theverge items=18 kept=13 errors=0 
-SOURCE openai items=7 kept=7 errors=0 
+SOURCE vnexpress-sohoa items=0 kept=0 errors=1 https://vnexpress.net/rss/so-hoa.rss: HTTPError HTTP Error 503: Service Unavailable
+SOURCE genk items=74 kept=63 errors=0 
+SOURCE techcrunch items=20 kept=14 errors=0 
+SOURCE theverge items=17 kept=12 errors=0 
+SOURCE openai items=3 kept=3 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=4 kept=4 errors=0 
+SOURCE google-ai items=4 kept=4 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=5 kept=5 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
@@ -14,8 +14,16 @@ SOURCE tuoitre-nss items=3 kept=3 errors=0
 SOURCE hackernews-sec items=15 kept=15 errors=0 
 SOURCE bleeping items=11 kept=11 errors=0 
 SOURCE securityweek-ai items=1 kept=1 errors=0 
-SOURCE darkreading items=5 kept=5 errors=0 
-NEW_ARTICLES 2 of pool 204
-GPT_MISSING https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html
+SOURCE darkreading items=4 kept=4 errors=0 
+NEW_ARTICLES 10 of pool 173
+GPT_MISSING https://genk.vn/tat-ca-nguoi-dan-dang-su-dung-dien-tren-ca-nuoc-chu-y-quy-dinh-moi-nhat-duoc-bo-sung-tu-1-6-2027-165261220015158291.chn
+GPT_MISSING https://genk.vn/oneplus-ban-dien-thoai-pin-9000mah-camera-200mp-man-hinh-185hz-gia-tot-nhung-nguoi-viet-muon-mua-cung-kho-165261220004954176.chn
+GPT_MISSING https://thanhnien.vn/dung-chatgpt-de-tu-bao-chua-mot-nguoi-dan-ong-gap-rac-roi-phap-ly-185261219105708245.htm
+GPT_MISSING https://genk.vn/400-gian-hang-3-ky-lan-1-tam-ve-di-san-francisco-khoi-nghiep-viet-san-sang-buoc-ra-the-gioi-165261220083636867.chn
+GPT_MISSING https://genk.vn/pin-mat-troi-2-lop-moi-giup-xe-dien-tu-sac-them-7400-km-moi-nam-chi-nho-do-xe-ngoai-nang-16526122008444376.chn
+GPT_MISSING https://genk.vn/bao-dong-do-tu-microsoft-ai-da-bat-dau-giao-tiep-voi-nhau-bang-mot-thu-ngon-ngu-ma-con-nguoi-khong-the-hieu-duoc-nhan-loai-dang-dung-truoc-nguy-co-mat-quyen-kiem-soat-165261220082007725.chn
+GPT_MISSING https://thanhnien.vn/robot-hinh-nguoi-trung-quoc-gay-kinh-ngac-voi-cu-lon-ba-vong-khong-can-lay-da-185261220002310885.htm
+GPT_MISSING https://genk.vn/dung-ai-tan-cong-mang-tin-tac-khien-tap-doan-sieu-thi-mat-3000-ty-sau-6-ngay-165261220081434566.chn
+GPT_MISSING https://thanhnien.vn/dau-la-smartphone-android-giong-iphone-duo-nhat-hien-nay-185261217151711572.htm
 GPT_MISSING https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban
-RUN_SUMMARY {"run_id": "20261219-2339-044930", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 4497, "cached": 0, "out": 14}, "est_usd": 0.000457, "d1_calls": 44}
+RUN_SUMMARY {"run_id": "20261220-0254-71381b", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 4947, "cached": 0, "out": 14}, "est_usd": 0.000502, "d1_calls": 44}
