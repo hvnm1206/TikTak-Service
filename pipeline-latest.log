@@ -1,12 +1,12 @@
-SOURCE vnexpress-sohoa items=22 kept=22 errors=0 
+SOURCE vnexpress-sohoa items=23 kept=23 errors=0 
 SOURCE genk items=70 kept=66 errors=0 
 SOURCE techcrunch items=38 kept=24 errors=0 
-SOURCE theverge items=20 kept=19 errors=0 
-SOURCE openai items=6 kept=6 errors=0 
-SOURCE anthropic items=2 kept=2 errors=0 
-SOURCE google-ai items=3 kept=3 errors=0 
+SOURCE theverge items=20 kept=17 errors=0 
+SOURCE openai items=8 kept=8 errors=0 
+SOURCE anthropic items=0 kept=0 errors=0 
+SOURCE google-ai items=2 kept=2 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=0 kept=0 errors=1 https://the-decoder.com/feed/: URLError <urlopen error timed out>
-SOURCE zdnet-ai items=10 kept=10 errors=0 
+SOURCE zdnet-ai items=11 kept=11 errors=0 
 SOURCE mit-tr-ai items=2 kept=2 errors=0 
 SOURCE wired-ai items=7 kept=7 errors=0 
 SOURCE thanhnien-cn items=22 kept=22 errors=0 
@@ -14,46 +14,6 @@ SOURCE tuoitre-nss items=5 kept=5 errors=0
 SOURCE hackernews-sec items=20 kept=20 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=6 kept=6 errors=0 
-SOURCE darkreading items=8 kept=8 errors=0 
-NEW_ARTICLES 63 of pool 237
-GPT_MISSING https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
-GPT_MISSING https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report
-GPT_MISSING https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
-GPT_MISSING https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
-GPT_MISSING https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links
-GPT_MISSING https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
-GPT_MISSING https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
-GPT_MISSING https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london
-GPT_MISSING https://vnexpress.net/luong-it-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html
-GPT_MISSING https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad
-GPT_MISSING https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft
-GPT_MISSING https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety
-GPT_MISSING https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials
-GPT_MISSING https://research.google/blog/embedding-free-topic-discovery-in-google-shopping
-GPT_MISSING https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar
-GPT_MISSING https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
-GPT_MISSING https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft
-GPT_MISSING https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war
-GPT_MISSING https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch
-GPT_MISSING https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues
-GPT_MISSING https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
-GPT_MISSING https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
-GPT_MISSING https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers
-GPT_MISSING https://genk.vn/vua-ra-truong-lap-trinh-vien-viet-dung-claude-tu-lam-app-dan-duong-bat-ngo-vuot-mat-google-maps-tren-app-store-165261222201616689.chn
-GPT_MISSING https://thanhnien.vn/google-ra-mat-ung-dung-antigravity-tren-android-va-iphone-185261222101410702.htm
-GPT_MISSING https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents
-GPT_MISSING https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code
-GPT_MISSING https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed
-GPT_MISSING https://genk.vn/5-mon-do-dung-365-ngay-thay-dang-tien-tung-dong-mua-som-ngay-nao-hoi-ngay-ay-165261222160028941.chn
-GPT_MISSING https://vnexpress.net/tac-nhan-anthropic-pha-quy-tac-che-dau-vet-trong-thu-nghiem-5159003.html
-GPT_MISSING https://genk.vn/mot-phan-mem-gia-lap-quen-mat-bi-reo-ten-vi-dau-hieu-vi-pham-phap-luat-tai-viet-nam-165261222185302327.chn
-GPT_MISSING https://thanhnien.vn/geng-va-virtuspro-thong-bao-chia-tay-toan-bo-doi-hinh-pubg-battlegrounds-185261222191327129.htm
-GPT_MISSING https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison
-GPT_MISSING https://thanhnien.vn/vi-sao-samsung-va-apple-bat-ngo-giam-tham-vong-voi-dien-thoai-gap-185261222161450067.htm
-GPT_MISSING https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
-GPT_MISSING https://vnexpress.net/samsung-mo-rong-ai-tac-nhan-tren-thiet-bi-gia-dinh-5159021.html
-GPT_MISSING https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
-GPT_MISSING https://genk.vn/cong-bo-288-trang-web-co-dau-hieu-vi-pham-phap-luat-ca-do-cung-cap-tool-hack-tai-khoan-game-165261222180401709.chn
-GPT_MISSING https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
-GPT_MISSING https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack
-RUN_SUMMARY {"run_id": "20261222-1831-c754ee", "new_written": 23, "model": "gpt-6-luna", "tokens": {"in": 16102, "cached": 0, "out": 3093}, "est_usd": 0.003157, "d1_calls": 72}
+SOURCE darkreading items=10 kept=10 errors=0 
+NEW_ARTICLES 54 of pool 238
+RUN_SUMMARY {"run_id": "20261223-0054-6faa50", "new_written": 54, "model": "gpt-6-luna", "tokens": {"in": 14388, "cached": 0, "out": 7095}, "est_usd": 0.004986, "d1_calls": 111}
