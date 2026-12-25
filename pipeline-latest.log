@@ -1,24 +1,57 @@
-SOURCE vnexpress-sohoa items=29 kept=29 errors=0 
-SOURCE genk items=73 kept=65 errors=0 
+SOURCE vnexpress-sohoa items=30 kept=30 errors=0 
+SOURCE genk items=73 kept=64 errors=0 
 SOURCE techcrunch items=19 kept=12 errors=0 
-SOURCE theverge items=17 kept=14 errors=0 
-SOURCE openai items=2 kept=2 errors=0 
+SOURCE theverge items=16 kept=13 errors=0 
+SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
 SOURCE google-ai items=1 kept=1 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=1 kept=1 errors=0 
 SOURCE mit-tr-ai items=3 kept=3 errors=0 
-SOURCE wired-ai items=4 kept=4 errors=0 
-SOURCE thanhnien-cn items=25 kept=25 errors=0 
+SOURCE wired-ai items=3 kept=3 errors=0 
+SOURCE thanhnien-cn items=23 kept=23 errors=0 
 SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=20 kept=20 errors=0 
-SOURCE bleeping items=14 kept=14 errors=0 
+SOURCE hackernews-sec items=21 kept=21 errors=0 
+SOURCE bleeping items=13 kept=13 errors=0 
 SOURCE securityweek-ai items=2 kept=2 errors=0 
 SOURCE darkreading items=6 kept=6 errors=0 
-NEW_ARTICLES 5 of pool 211
-GPT_MISSING https://thanhnien.vn/nhieu-may-tinh-bang-samsung-apple-sap-bi-ngung-cap-nhat-185261225000224442.htm
-GPT_MISSING https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html
-GPT_MISSING https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents
-GPT_MISSING https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html
-GPT_MISSING https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people
-RUN_SUMMARY {"run_id": "20261225-0058-978b39", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 5011, "cached": 0, "out": 14}, "est_usd": 0.000508, "d1_calls": 44}
+NEW_ARTICLES 57 of pool 205
+GPT_MISSING https://genk.vn/samsung-ra-mat-mau-tv-khach-san-the-frame-tai-hitec-2026-165262512143656207.chn
+GPT_MISSING https://genk.vn/giai-phap-crm-cho-doanh-nghiep-lu-hanh-tai-viet-nam-165261225154801974.chn
+GPT_MISSING https://genk.vn/crm-giup-doanh-nghiep-du-lich-nang-cao-quan-tri-khach-hang-165261225151203694.chn
+GPT_MISSING https://genk.vn/crm-giup-doanh-nghiep-han-che-bo-sot-khach-hang-165261225150657445.chn
+GPT_MISSING https://thanhnien.vn/vi-sao-laptop-windows-11-luc-mo-tuc-thi-luc-phai-cho-khoi-dong-185261225141208406.htm
+GPT_MISSING https://genk.vn/samsung-gioi-thieu-cac-cong-cu-giao-duc-moi-danh-cho-man-hinh-tuong-tac-tai-trien-lam-istelive-26-165262512142848913.chn
+GPT_MISSING https://genk.vn/moi-gioi-nghi-viec-san-giu-du-lieu-khach-the-nao-165261225151428092.chn
+GPT_MISSING https://genk.vn/san-moi-gioi-bat-dong-san-nen-chon-crm-the-nao-165261225150526057.chn
+GPT_MISSING https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds
+GPT_MISSING https://vnexpress.net/chu-tich-samsung-viet-nam-ai-can-thich-ung-voi-con-nguoi-5160179.html
+GPT_MISSING https://thanhnien.vn/lo-dien-thiet-ke-bo-ba-iphone-18-18e-va-air-2-185261225143542988.htm
+GPT_MISSING https://genk.vn/su-hy-huu-cua-pham-hy-hieu-16526122514383309.chn
+GPT_MISSING https://thanhnien.vn/nguoi-dung-iphone-bat-man-vi-siri-ai-gioi-han-luot-su-dung-185261225133528334.htm
+GPT_MISSING https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html
+GPT_MISSING https://thanhnien.vn/nhung-san-pham-cong-nghe-gay-that-vong-trong-nam-2026-185261224111133891.htm
+GPT_MISSING https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+GPT_MISSING https://vnexpress.net/sam-altman-ai-thong-minh-hon-con-nguoi-o-mot-so-khia-canh-5160007.html
+GPT_MISSING https://genk.vn/ai-phan-tich-hang-nghin-cuoc-goi-phat-hien-xu-huong-va-nhu-cau-khach-hang-165261225123240453.chn
+GPT_MISSING https://genk.vn/chiec-iphone-dang-mua-hon-ca-iphone-duo-16526122512153593.chn
+GPT_MISSING https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+GPT_MISSING https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+GPT_MISSING https://genk.vn/noel-duoi-con-mat-cua-chatgpt-165261225120210548.chn
+GPT_MISSING https://vnexpress.net/trang-lanh-sang-nhat-nam-tren-bau-troi-the-gioi-5160134.html
+GPT_MISSING https://genk.vn/nam-2026-la-nam-bung-no-cua-robot-vuot-usain-bolt-thuong-dai-len-san-ty-usd-va-lenh-cam-khan-165261225100321625.chn
+GPT_MISSING https://genk.vn/khoe-hon-nguoi-tinh-khon-vi-sao-nguoi-neanderthal-va-denisova-van-tuyet-chung-165261225100112867.chn
+GPT_MISSING https://genk.vn/di-choi-le-quen-tat-may-lanh-tinh-nang-dieu-khien-qua-dien-thoai-nao-dang-dung-165261225111906426.chn
+GPT_MISSING https://vnexpress.net/robot-lap-rap-robot-trong-nha-may-trung-quoc-5159869.html
+GPT_MISSING https://genk.vn/moi-ban-tu-lap-smartphone-cua-nam-cho-minh-dua-tren-7-chiec-dien-thoai-thong-minh-dang-nho-nhat-2026-165261224154519942.chn
+GPT_MISSING https://genk.vn/loat-robot-pha-ky-luc-guinness-nam-2026-chay-vuot-con-nguoi-giai-rubik-nhanh-hon-chop-mat-165261225095957046.chn
+GPT_MISSING https://vnexpress.net/hom-nay-dong-cong-chung-ket-tech-awards-2026-5158505.html
+GPT_MISSING https://genk.vn/vua-ra-mat-startup-neo-cloud-do-ts-pham-hy-hieu-dan-dat-da-ghi-dau-an-nen-thanh-cong-mo-hinh-754-ty-tham-so-glm-54-tang-toc-gan-gap-doi-tren-chip-amd-165261225105041267.chn
+GPT_MISSING https://thanhnien.vn/ban-dan-va-ai-minh-chung-khat-vong-lam-chu-cong-nghe-cua-viet-nam-185261225094602391.htm
+GPT_MISSING https://genk.vn/iphone-17-pro-max-iphone-18-pro-max-giam-gia-hang-trieu-dong-dip-cuoi-nam-165261225033358784.chn
+GPT_MISSING https://vnexpress.net/tram-iss-hong-may-bom-amoniac-5159880.html
+GPT_MISSING https://genk.vn/bao-ve-nhung-du-lieu-quan-trong-bat-dau-tu-thoi-quen-sao-luu-dung-cach-165261221122617825.chn
+GPT_MISSING https://genk.vn/lo-dien-mang-luoi-buon-lau-tai-khoan-claude-tu-dong-nam-a-sang-trung-quoc-viet-nam-bi-nhac-ten-16526122509582036.chn
+GPT_MISSING https://genk.vn/tin-vui-cho-nhieu-nguoi-dung-iphone-cu-165261225032413892.chn
+GPT_MISSING https://genk.vn/duoc-hua-bao-hanh-6-nam-khi-mua-xe-chu-xe-trung-quoc-phat-hien-hon-30-bo-phan-chi-duoc-bao-hanh-3-nam-165261225093249248.chn
+RUN_SUMMARY {"run_id": "20261225-0942-f783de", "new_written": 19, "model": "gpt-6-luna", "tokens": {"in": 12478, "cached": 0, "out": 2486}, "est_usd": 0.002491, "d1_calls": 67}
