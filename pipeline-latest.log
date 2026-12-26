@@ -1,19 +1,51 @@
-SOURCE vnexpress-sohoa items=29 kept=29 errors=0 
-SOURCE genk items=71 kept=65 errors=0 
+SOURCE vnexpress-sohoa items=25 kept=25 errors=0 
+SOURCE genk items=70 kept=64 errors=0 
 SOURCE techcrunch items=12 kept=8 errors=0 
 SOURCE theverge items=11 kept=8 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=0 kept=0 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
+SOURCE google-ai items=0 kept=0 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=0 kept=0 errors=0 
 SOURCE mit-tr-ai items=1 kept=1 errors=0 
 SOURCE wired-ai items=2 kept=2 errors=0 
-SOURCE thanhnien-cn items=24 kept=24 errors=0 
-SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=16 kept=16 errors=0 
+SOURCE thanhnien-cn items=22 kept=22 errors=0 
+SOURCE tuoitre-nss items=2 kept=2 errors=0 
+SOURCE hackernews-sec items=15 kept=15 errors=0 
 SOURCE bleeping items=6 kept=6 errors=0 
-SOURCE securityweek-ai items=1 kept=1 errors=0 
+SOURCE securityweek-ai items=0 kept=0 errors=0 
 SOURCE darkreading items=2 kept=2 errors=0 
-NEW_ARTICLES 8 of pool 175
-RUN_SUMMARY {"run_id": "20261226-0045-af5de8", "new_written": 8, "model": "gpt-6-luna", "tokens": {"in": 4502, "cached": 0, "out": 1345}, "est_usd": 0.001123, "d1_calls": 52}
+NEW_ARTICLES 32 of pool 165
+GPT_MISSING https://genk.vn/crm-phan-quyen-du-lieu-nhieu-tang-trong-doanh-nghiep-lon-165261226153830122.chn
+GPT_MISSING https://genk.vn/chiec-den-nho-nay-khien-kinh-meta-bi-cam-ban-16526122514182588.chn
+GPT_MISSING https://genk.vn/loat-thu-doan-lieu-linh-de-tuon-chip-nvidia-vao-trung-quoc-tu-dong-gia-lam-rac-thai-den-dinh-dot-ca-trung-tam-du-lieu-165261226154950455.chn
+GPT_MISSING https://genk.vn/hang-robot-hut-bui-quen-mat-gap-kho-viet-nam-bat-ngo-co-ten-165261225141808504.chn
+GPT_MISSING https://thanhnien.vn/ly-do-may-in-cu-la-muc-tieu-hang-dau-cua-tin-tac-18526122613461939.htm
+GPT_MISSING https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code
+GPT_MISSING https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact
+GPT_MISSING https://vnexpress.net/khoi-dong-bang-chiu-nhiet-1-000-do-c-5160197.html
+GPT_MISSING https://genk.vn/vnpt-ra-mat-ai-laptop-do-ky-su-viet-phat-trien-xu-ly-du-lieu-ngay-tren-may-di-may-bay-hay-mat-mang-van-dung-duoc-ai-16526122614574044.chn
+GPT_MISSING https://genk.vn/tv-samsung-danh-cho-khach-san-ca-nhan-hoa-trai-nghiem-tv-tai-phong-nghi-mot-cach-don-gian-165261226141548044.chn
+GPT_MISSING https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+GPT_MISSING https://genk.vn/o-ssd-tren-may-tinh-cua-ban-sap-chay-nhanh-hon-ma-khong-can-ton-mot-xu-nang-cap-165261226133744707.chn
+GPT_MISSING https://genk.vn/crm-private-cloud-giai-phap-bao-mat-du-lieu-doanh-nghiep-1652612261204504.chn
+GPT_MISSING https://thanhnien.vn/nhung-cong-nghe-dot-pha-cua-smartphone-trung-quoc-trong-nam-2026-1852612241714388.htm
+GPT_MISSING https://genk.vn/doanh-nghiep-lu-hanh-nen-chon-phan-mem-crm-nao-tot-165261226115840246.chn
+GPT_MISSING https://thanhnien.vn/ces-2027-sap-dien-ra-loat-cong-nghe-dang-mong-cho-dan-lo-dien-185261224220142705.htm
+GPT_MISSING https://thanhnien.vn/samsung-galaxy-a38-sap-toi-se-co-hai-muc-ram-185261226105242595.htm
+GPT_MISSING https://vnexpress.net/cach-zalo-phat-trien-he-sinh-thai-ai-tieng-viet-5160411.html
+GPT_MISSING https://genk.vn/chu-dau-tu-quan-ly-dai-ly-bat-dong-san-the-nao-165261226105635972.chn
+GPT_MISSING https://genk.vn/trang-bi-ky-nang-san-sang-cho-tuong-lai-cho-hoc-sinh-va-giao-vien-tren-khap-dong-nam-a-va-chau-dai-duong-165261226105523423.chn
+GPT_MISSING https://genk.vn/lieu-the-he-sau-nay-co-con-biet-google-dich-la-gi-165261226015049654.chn
+GPT_MISSING https://genk.vn/cu-ong-102-tuoi-nghi-huu-sau-25-nam-lam-viec-sep-tiet-lo-van-cham-chi-hon-nhieu-dong-nghiep-tre-165261225175049838.chn
+GPT_MISSING https://genk.vn/vivo-dang-thu-nghiem-smartphone-pin-khung-15000-mah-dung-ca-tuan-khong-can-sac-165261225175203185.chn
+GPT_MISSING https://vnexpress.net/lo-trinh-tiep-theo-cua-sieu-ten-lua-starship-sau-ky-tich-bat-kep-5159670.html
+GPT_MISSING https://genk.vn/lg-ra-mat-laptop-gram-17-inch-sieu-nhe-pin-dung-265-gio-trang-bi-intel-core-ultra-x9-165261225174944569.chn
+GPT_MISSING https://genk.vn/samsung-ai-assistant-giup-giao-vien-xay-dung-nhung-bai-hoc-hap-dan-va-de-tiep-can-hon-165261226091357061.chn
+GPT_MISSING https://genk.vn/dinh-hinh-tuong-lai-ai-voi-trong-tam-la-niem-tin-cua-nguoi-tieu-dung-165261226083324779.chn
+GPT_MISSING https://genk.vn/khung-hoang-linh-kien-khien-msi-ra-mat-laptop-gaming-gia-45-trieu-dong-nhung-khong-co-card-do-hoa-roi-165261225174841718.chn
+GPT_MISSING https://genk.vn/lap-trinh-vien-dua-ai-vao-may-tinh-casio-nhung-chatbot-chi-biet-chui-nguoi-dung-va-tu-choi-giai-toan-165261225174745186.chn
+GPT_MISSING https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn
+GPT_MISSING https://genk.vn/ikea-bi-hack-hang-loat-nguoi-dung-tung-review-san-pham-bi-lo-thong-tin-16526122607593414.chn
+GPT_MISSING https://thanhnien.vn/nhung-vu-tin-tac-tan-cong-gay-chan-dong-trong-nam-2026-185261223143142771.htm
+RUN_SUMMARY {"run_id": "20261226-0915-0d7c6f", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 6392, "cached": 0, "out": 14}, "est_usd": 0.000646, "d1_calls": 44}
