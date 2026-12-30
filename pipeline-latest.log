@@ -1,46 +1,59 @@
-SOURCE vnexpress-sohoa items=26 kept=26 errors=0 
+SOURCE vnexpress-sohoa items=24 kept=24 errors=0 
 SOURCE genk items=68 kept=61 errors=0 
 SOURCE techcrunch items=26 kept=18 errors=0 
-SOURCE theverge items=13 kept=10 errors=0 
+SOURCE theverge items=16 kept=12 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
 SOURCE google-ai items=3 kept=3 errors=0 
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=3 kept=3 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
-SOURCE wired-ai items=4 kept=4 errors=0 
-SOURCE thanhnien-cn items=26 kept=26 errors=0 
+SOURCE wired-ai items=3 kept=3 errors=0 
+SOURCE thanhnien-cn items=23 kept=23 errors=0 
 SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=25 kept=25 errors=0 
+SOURCE hackernews-sec items=24 kept=24 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
-SOURCE securityweek-ai items=2 kept=2 errors=0 
+SOURCE securityweek-ai items=1 kept=1 errors=0 
 SOURCE darkreading items=5 kept=5 errors=0 
-NEW_ARTICLES 27 of pool 211
-GPT_MISSING https://vnexpress.net/google-bi-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-5161743.html
+NEW_ARTICLES 72 of pool 205
+GPT_MISSING https://genk.vn/bi-mat-ban-quyen-windows-sau-khi-cap-nhat-bios-khach-hang-cau-cuu-microsoft-va-duoc-nhan-vien-hang-crack-ho-16526123020141179.chn
+GPT_MISSING https://genk.vn/ret-keo-dai-6-mau-may-suoi-tu-300k-dang-mua-co-ca-suoi-gom-suoi-dau-va-may-suoi-cam-tay-165261230151524765.chn
+GPT_MISSING https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough
+GPT_MISSING https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros
+GPT_MISSING https://genk.vn/vinfast-evo-grand-ii-di-toi-262-km-sau-moi-lan-sac-day-tien-dien-chi-khoang-1-4-tien-xang-165261230190918255.chn
+GPT_MISSING https://genk.vn/pin-than-kem-pin-kiem-hay-lithium-chon-sao-cho-dung-thiet-bi-trong-nha-dip-tet-165261230190741088.chn
+GPT_MISSING https://genk.vn/ram-ssd-tang-gia-den-muc-nhan-vien-quay-sang-trom-linh-kien-cua-chinh-cong-ty-minh-165261230180146539.chn
+GPT_MISSING https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html
+GPT_MISSING https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
+GPT_MISSING https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6
+GPT_MISSING https://genk.vn/nha-san-xuat-muon-tan-dung-ram-tai-che-nhung-nguoi-dung-lai-khong-thich-the-165261230180403453.chn
+GPT_MISSING https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+GPT_MISSING https://www.wired.com/story/expired-tired-wired-ai-agents-privacy
+GPT_MISSING https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too
+GPT_MISSING https://vnexpress.net/samsung-muon-thay-doi-trai-nghiem-tv-voi-agentic-ai-5161942.html
+GPT_MISSING https://genk.vn/tuong-bien-mat-vinh-vien-windows-10-mobile-bat-ngo-hoi-sinh-tren-smartphone-android-165261230155850687.chn
+GPT_MISSING https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment
+GPT_MISSING https://genk.vn/khong-hieu-kieu-gi-cac-phap-su-mang-ca-airdrop-len-may-anh-165261230162059161.chn
+GPT_MISSING https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers
+GPT_MISSING https://genk.vn/qua-khung-khiep-dien-thoai-pin-10000mah-gio-thanh-tieu-chuan-moi-nam-sau-se-con-toi-muc-nao-165261230115344996.chn
 GPT_MISSING https://genk.vn/nhung-mon-do-tung-gay-sot-tai-ces-2026-nhieu-thu-van-chua-ai-mua-duoc-165261230105218908.chn
-GPT_MISSING https://thanhnien.vn/tinh-nang-tren-samsung-galaxy-hon-10-nam-tuoi-van-huu-ich-den-ngay-nay-185261228114001811.htm
-GPT_MISSING https://genk.vn/galaxy-s27-series-co-the-e-nhat-lich-su-leakster-noi-tieng-dua-ra-4-ly-do-nay-165261229213237639.chn
-GPT_MISSING https://vnexpress.net/phat-hien-loai-cua-moi-tren-nui-da-voi-phong-nha-ke-bang-5161670.html
-GPT_MISSING https://genk.vn/hang-trung-quoc-ra-mat-card-do-hoa-gaming-co-bo-nho-gap-3-lan-rtx-5090-tuyen-bo-chay-ai-nhanh-gap-7-lan-rtx-5080-165261230030738016.chn
-GPT_MISSING https://genk.vn/xiaomi-ra-mat-o-cam-dien-thong-minh-gia-hon-250000d-co-man-hinh-wi-fi-6-chiu-tai-2500w-165261229211248063.chn
-GPT_MISSING https://thanhnien.vn/hai-sinh-vien-thuc-hien-cuoc-tan-cong-chua-tung-xay-ra-doi-voi-ang-ten-starlink-185261229145723582.htm
-GPT_MISSING https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
-GPT_MISSING https://genk.vn/google-bi-danh-cap-ngay-trong-dem-giang-sinh-165261230003209568.chn
-GPT_MISSING https://genk.vn/samsung-ra-mat-cam-bien-camera-200mp-kich-thuoc-tiem-can-1-inch-do-nhay-sang-tang-36-ho-tro-quay-4k-180fps-165261229210959014.chn
-GPT_MISSING https://vnexpress.net/lay-hieu-qua-ung-dung-lam-thuoc-do-cac-nghien-cuu-nang-luong-hat-nhan-5161587.html
-GPT_MISSING https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac
-GPT_MISSING https://thanhnien.vn/ung-dung-claude-bi-phat-hien-am-tham-quet-he-thong-tren-pc-nguoi-dung-185261229163053638.htm
-GPT_MISSING https://genk.vn/anthropic-am-tham-kiem-tra-may-tinh-nguoi-dung-claude-desktop-165261230080713113.chn
-GPT_MISSING https://genk.vn/chatgpt-gemini-va-claude-bi-canh-bao-vi-san-sang-thay-doi-ca-loi-khuyen-y-te-khan-cap-165261230071732369.chn
-GPT_MISSING https://genk.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-165261230080559187.chn
-GPT_MISSING https://vnexpress.net/vi-sao-giao-dich-khoa-hoc-cong-nghe-o-viet-nam-con-it-5161561.html
-GPT_MISSING https://vnexpress.net/bac-si-dung-ai-mo-noi-soi-lay-u-nao-qua-duong-mui-5161209.html
-GPT_MISSING https://genk.vn/giu-bitcoin-trong-vi-ca-nhan-khong-bi-phat-nhung-mua-ban-ngoai-luong-sau-24-6-2027-co-the-mat-toi-25-trieu-dong-1652612300715568.chn
-GPT_MISSING https://thanhnien.vn/co-nen-luu-video-camera-an-ninh-truc-tiep-vao-the-nho-o-cung-185261229235414167.htm
-GPT_MISSING https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture
-GPT_MISSING https://vnexpress.net/ly-do-ai-khien-o-cung-hdd-khan-hang-5161484.html
-GPT_MISSING https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs
-GPT_MISSING https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026
-GPT_MISSING https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
-GPT_MISSING https://vnexpress.net/10-ty-phu-ai-tu-than-tre-nhat-the-gioi-5161205.html
-RUN_SUMMARY {"run_id": "20261230-0414-217d38", "new_written": 0, "model": "gpt-6-luna", "tokens": {"in": 6742, "cached": 0, "out": 14}, "est_usd": 0.000681, "d1_calls": 44}
+GPT_MISSING https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn
+GPT_MISSING https://genk.vn/neu-to-chuc-chuoi-hoat-dong-ky-niem-77-nam-ngay-truyen-thong-hoc-sinh-sinh-vien-165261230154146083.chn
+GPT_MISSING https://thanhnien.vn/google-vua-bi-hack-muc-do-nghiem-trong-den-dau-185261230152911945.htm
+GPT_MISSING https://tuoitre.vn/ai-tu-xay-mo-hinh-hoc-may-giup-nhom-khoa-hoc-dan-dau-cuoc-thi-vu-tru-hoc-quoc-te-100261230120501112.htm
+GPT_MISSING https://thanhnien.vn/dien-thoai-dau-tien-su-dung-cam-bien-camera-200-mp-moi-cua-samsung-185261230144909899.htm
+GPT_MISSING https://vnexpress.net/doanh-nghiep-co-the-vay-von-dua-tren-tai-san-tri-tue-5161842.html
+GPT_MISSING https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls
+GPT_MISSING https://vnexpress.net/spacex-muon-trien-khai-605-ve-tinh-phu-song-mat-trang-5161798.html
+GPT_MISSING https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
+GPT_MISSING https://genk.vn/gpt-63-dau-co-voi-claude-fable-52-o-muc-suy-luan-toi-da-cai-ket-bat-ngo-sau-3-tieng-thi-dau-165261230134952921.chn
+GPT_MISSING https://genk.vn/mot-nam-trai-nghiem-25-mau-may-doc-sach-tu-10-thuong-hieu-thi-truong-e-ink-2026-soi-dong-va-phan-hoa-den-dau-165261230110437901.chn
+GPT_MISSING https://thanhnien.vn/cong-cu-giup-macos-co-the-chay-tren-ipad-va-iphone-doi-cu-185261230111146249.htm
+GPT_MISSING https://vnexpress.net/xay-dung-to-hop-cong-nghiep-cong-nghe-so-dau-tien-o-mien-tay-5161780.html
+GPT_MISSING https://genk.vn/chon-tv-don-tet-dinh-mui-dau-la-san-pham-phu-hop-cho-gia-dinh-dong-nguoi-165261230121524047.chn
+GPT_MISSING https://thanhnien.vn/loi-airpods-pro-3-ngon-hang-gb-bo-nho-iphone-185261230114644668.htm
+GPT_MISSING https://genk.vn/giam-doc-ai-cua-meta-che-bai-con-nguoi-qua-kem-coi-bi-ai-thay-the-la-khong-the-tranh-khoi-165261230131608386.chn
+GPT_MISSING https://genk.vn/bi-vans-to-logo-gan-giong-hoa-tiet-caro-startup-robot-39-ty-usd-dap-tra-cuc-gat-165261230111737585.chn
+GPT_MISSING https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html
+GPT_MISSING https://genk.vn/tung-nga-sap-mat-thanh-tro-cuoi-robot-hinh-nguoi-nga-tai-xuat-thach-thuc-my-va-trung-quoc-165261230114153884.chn
+RUN_SUMMARY {"run_id": "20261230-1326-3dd45c", "new_written": 32, "model": "gpt-6-luna", "tokens": {"in": 14103, "cached": 0, "out": 4199}, "est_usd": 0.00351, "d1_calls": 83}
