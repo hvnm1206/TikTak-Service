@@ -1,19 +1,19 @@
-SOURCE vnexpress-sohoa items=25 kept=25 errors=0 
-SOURCE genk items=68 kept=62 errors=0 
+SOURCE vnexpress-sohoa items=31 kept=31 errors=0 
+SOURCE genk items=69 kept=61 errors=0 
 SOURCE techcrunch items=21 kept=15 errors=0 
 SOURCE theverge items=14 kept=11 errors=0 
 SOURCE openai items=0 kept=0 errors=0 
 SOURCE anthropic items=0 kept=0 errors=0 
-SOURCE google-ai items=2 kept=2 errors=0 
+SOURCE google-ai items=2 kept=2 errors=1 https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0
 SOURCE the-decoder items=10 kept=10 errors=0 
 SOURCE zdnet-ai items=7 kept=7 errors=0 
 SOURCE mit-tr-ai items=0 kept=0 errors=0 
 SOURCE wired-ai items=3 kept=3 errors=0 
-SOURCE thanhnien-cn items=21 kept=21 errors=0 
+SOURCE thanhnien-cn items=19 kept=19 errors=0 
 SOURCE tuoitre-nss items=3 kept=3 errors=0 
-SOURCE hackernews-sec items=22 kept=22 errors=0 
+SOURCE hackernews-sec items=19 kept=19 errors=0 
 SOURCE bleeping items=15 kept=15 errors=0 
 SOURCE securityweek-ai items=1 kept=1 errors=0 
 SOURCE darkreading items=4 kept=4 errors=0 
-NEW_ARTICLES 5 of pool 201
-RUN_SUMMARY {"run_id": "20261231-0130-c5d90d", "new_written": 5, "model": "gpt-6-luna", "tokens": {"in": 4563, "cached": 0, "out": 809}, "est_usd": 0.000861, "d1_calls": 49}
+NEW_ARTICLES 54 of pool 201
+RUN_SUMMARY {"run_id": "20261231-0958-8d2f64", "new_written": 54, "model": "gpt-6-luna", "tokens": {"in": 13580, "cached": 0, "out": 7109}, "est_usd": 0.004913, "d1_calls": 105}
